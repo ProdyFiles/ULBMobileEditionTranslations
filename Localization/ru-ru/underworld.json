@@ -27,7 +27,7 @@
 		"* это выражение твоего\n{offset_x=40}лица...",
 		"* это то же самое выражение,\n{offset_x=40}которое я видел много раз\n{offset_x=40}раньше.",
 		"* хех...{sound=off}",
-		"{call=Underworld:skiplabeldie}{call=Underworld:aggression}* давай просто перейдём к\n{offset_x=40}делу.",
+		"{call=Underworld:skiplabeldie}{call=Underworld:aggression}* давай просто перейдём к\n{offset_x=40}делу."
 		],
 	"pacifist_hall": [
 		"* я рад, что это наконец-то\n{offset_x=40}закончилось, спустя\n{offset_x=40}столько времени...",
