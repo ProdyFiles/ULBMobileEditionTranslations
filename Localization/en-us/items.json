@@ -21,5 +21,5 @@
 			"eat": "* You ate the S.Piece.\n* You recovered {hp} HP!"
 		}
 	},
-	"item_page_label": "PAGE",
+	"item_page_label": "PAGE"
 }
