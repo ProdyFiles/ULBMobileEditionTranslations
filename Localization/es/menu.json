@@ -1,1 +1,80 @@
-{}
+{
+    "menu_buttons": [
+        "COMENZAR",
+        "EXTRAs",
+        "AJUSTES",
+        "SALIR"
+    ],
+    "back": [
+        "Toca para volver"
+    ],
+    "tabs": [
+        "-SELECCIONA LA FASE-",
+        "-CONFIGURACION-"
+    ],
+    "enterextras": [
+        "Bienvenidos a EXTRAs!"
+    ],
+    "characters": [
+        "Sans (Legacy)\nAtaqué 1 Defensa 1\nEsta vez lo hará\nintentará hacer todo lo posible para\nDetenerte!",
+        "Sans (Canonico)\nAtaqué 1 Defensa 1\nEsta vez lo hará \nintentará hacer todo lo posible para\nDetenerte!",
+        "Sans (Beta)\nAtaqué 1 Defensa 1\nEsta vez lo hará\nintentará hacer todo lo posible para\nDetenerte!",
+        "Sans (Alpha)\nAtaqué 1 Defensa 1\nEsta vez lo hará\nHará todo lo posible por\nDetenerte!",
+        "Papyrus\nAtaqué 20 Defensa 30\nQue lamentable\nesqueleto...",
+        "Gaster\nAtaqué ?? Defensa ??\n?????????????\n???????"
+    ],
+    "membersplash": [
+        "Elige un integrante del equipó:"
+    ],
+    "spriters": [
+        ""
+    ],
+    "pagelabel": [
+        "PÁGINA"
+    ],
+    "settingslist": [
+        "Configuración principal",
+        "Configuración de volumen",
+        "Calidad",
+        "Complejidad",
+        "Datos"
+    ],
+    "configureoptions": [
+        "Modo de Depuración ",
+        "Personalizar Controles...",
+        "Idioma:",
+        "Volumen principal:",
+        "Volumen de la banda sonora:",
+        "Volumen de efectos:",
+        "Tema:",
+        "Habilitar Luces:",
+        null,
+        "Audio de la Fase 3:"
+    ],
+    "controltype": [
+        "Palo",
+        "Cruceta",
+        "Teclado"
+    ],
+    "controleditor": [
+        "APLICAR",
+        "POR DEFECTO",
+        "CERRAR",
+        "Boton 'C'"
+    ],
+    "lang_popup": [
+        "Cambiar el idioma",
+        "Seguro que quieres cambiar el idioma?\nEl juego se reiniciará.",
+        "Continuar",
+        "Cancelar"
+    ],
+    "theme_popup": [
+        "Cambio de tema",
+        "Seguro que quieres cambiar el tema?\nEl juego se reiniciará.",
+        "Continuar",
+        "Cancelar"
+    ],
+    "themes": [
+        "Ultimo"
+    ]
+}
