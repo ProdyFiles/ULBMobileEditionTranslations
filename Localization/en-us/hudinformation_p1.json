@@ -1,15 +1,15 @@
 {
-	"act_commands_p1": [
-		"* Check",
-		"* Taunt"
-		],
-	"act_flavor_1_p1": [
-		"* SANS 1 ATK 1 DEF\n* The easiest enemy.\n* You already know that.",
-		"* But he doesn't seem to joke\n{offset_x=32}around anymore."
-		],
-	"act_flavor_2_p1": [
-		"* You tell Sans he has failed to\n{offset_x=32}stop you before.",
-		"* He didn't care at all."
-		],
-	"miss_p1": "MISS"
+    "act_commands_p1": [
+        "* Check",
+        "* Taunt"
+    ],
+    "act_flavor_1_p1": [
+        "* SANS 1 ATK 1 DEF\n* The easiest enemy.\n* You already know that.",
+        "* But he doesn't tend to joke\n{offset_x=32}around anymore."
+    ],
+    "act_flavor_2_p1": [
+        "* You tell Sans that he has failed to\n{offset_x=32}stop you before.",
+        "* He doesn't care at all."
+    ],
+    "miss_p1": "MISS"
 }
