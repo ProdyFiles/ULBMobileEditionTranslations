@@ -1,117 +1,114 @@
 {
-	"secret": [
-		"WOW YOU FOUND A SECRET!!!"
-		],
-	"skip": [
-		"[color=#ffff0055]Double-Tap to Skip[/color]",
-		"[color=#ffff0055]Tap to Skip[/color]"
-		],
-
-	"lastcorridor_firstenc": [
-		"* heya.",
-		"* you've been busy, huh?",
-		"* heh heh heh... as always.",
-		"* so, i've got a question\n{offset_x=40}for ya.",
-		"* but this time, it's a\n{offset_x=40}different one.",
-		"* how do you think your\n{offset_x=40}actions changed this\n{offset_x=40}world?",
-		"* still not very outspoken,\n{offset_x=40}eh?",
-		"* well, doesn't matter\n{offset_x=40}anyway.",
-		"* you can drop the act now.\n{offset_x=40}i already know everything.",
-		"* what i am gonna do now?",
-		"* well, you will see very\n{offset_x=40}soon.",
-		"* ...{sound=off}",
-		"{call=Underworld:skiplabeldie}{call=Underworld:aggression}* let's just get to the\n{offset_x=40}point."
-		],
-	"lastcorridor_repeat": [
-		"* hey.",
-		"* that expression you're\n{offset_x=40}having...",
-		"* is the same expression i\n{offset_x=40}saw multiple of times\n{offset_x=40}before.",
-		"* heh...{sound=off}",
-		"{call=Underworld:skiplabeldie}{call=Underworld:aggression}* let's just get to the\n{offset_x=40}point."
-		],
-	"pacifist_hall": [
-		"* i’m glad this is finally\n{offset_x=40}over, after so long...",
-		"* we can put this nightmare\n{offset_x=40}to an end.",
-		"* i trust you to make things\n{offset_x=40}right once you go back.",
-		"* goodbye kid."
-		],
-
-	"throneroom": [
-		"* Gotcha!",
-		"* What? Did you really think\n{offset_x=40}that I would let you go\n{offset_x=40}that easily?",
-		"* Oh please!",
-		"* You would never forget\n{offset_x=40}about your best friend,\n{offset_x=40}would you?",
-		"* Well...",
-		"* So much for trying to be\n{offset_x=40}by your side.",
-		"* Anyway, I brought you a\n{offset_x=40}little surprise!",
-		"* While you were fighting\n{offset_x=40}smiley trashbag right\n{offset_x=40}there...",
-		"* The king himself has\n{offset_x=40}spectated you all along!",
-		"* Aaand he also heard the\n{offset_x=40}best parts!",
-		"* Isn't that right?"
-		],
-	"throneroom_asgorejoins": [
-		"* Sigh...",
-		"* Indeed.",
-		"{voice=Flowey}* However, it's pretty\n{offset_x=40}unfortunate for you, pal.",
-		"{voice=Flowey}* This is the end of your\n{offset_x=40}journey!",
-		"{voice=Flowey}* Golly, and to think that\n{offset_x=40}you have wasted all\n{offset_x=40}your efforts...",
-		"{voice=Flowey}* Just to get to the\n{offset_x=40}ending...",
-		"{voice=Flowey}* Well, there you have it.\n{offset_x=40}It's a dead end!",
-		"* Let's just get this over\n{offset_x=40}with.",
-		"{call=/root/Underworld:asgorerotatepls}* ...",
-		"* Quite frankly...\n{offset_x=40}I never wanted to do this\n{offset_x=40}again.",
-		"* But it's obvious by now...",
-		"* You have no redeem.",
-		"* Everywhere you were going,\n{offset_x=40}you sought destruction,\n{offset_x=40}and havoc.",
-		"* And each and every\n{offset_x=40}moment...",
-		"* It was MY kind who endured\n{offset_x=40}all that suffering.",
-		"* But now...",
-		"* I'm willing to put an end\n{offset_x=40}to this, once and for all.",
-		"* ..."
-		],
-	"throneroom_asgoreballsheskiller": [
-		"* Farewell, human."
-		],
-
-	"surface": [
-		"* ...",
-		"* (Sigh)",
-		"{voice=Flowey}* You don't seem very\n{offset_x=40}content with your\n{offset_x=40}accomplishment.",
-		"{voice=Flowey}* I thought reaching the\n{offset_x=40}surface was your primary\n{offset_x=40}goal.",
-		"{voice=Flowey}* Did something happen\n{offset_x=40}to that?",
-		"* Yes...",
-		"* Getting to the surface\n{offset_x=40}was my primary goal...",
-		"* And I have finally managed\n{offset_x=40}to destroy the barrier\n{offset_x=40}after a very...",
-		"* Very long time...",
-		"* ...",
-		"* But as if that barely\n{offset_x=40}even matters anymore.",
-		"* I've lost hundreds of\n{offset_x=40}innocent monsters...",
-		"* To a child, whose sole\n{offset_x=40}objective was to\n{offset_x=40}destroy...",
-		"* And eradicate each and\n{offset_x=40}every thing they see.",
-		"* And what's even more\n{offset_x=40}unfortunate is...",
-		"* That it's not only their\n{offset_x=40}fault. But mine as well.",
-		"* If only I had taken action\n{offset_x=40}much earlier...",
-		"* Maybe, things wouldn't\n{offset_x=40}of looked so grim right\n{offset_x=40}now.",
-		"* ...",
-		"* Whatever that skeleton\n{offset_x=40}said earlier...\n{offset_x=40}he was right.",
-		"* All this time, I barely\n{offset_x=40}have done anything\n{offset_x=40}to prevent this.",
-		"* I have failed to save my\n{offset_x=40}kind from mass-genocide.",
-		"* I have failed to take\n{offset_x=40}action when it truly\n{offset_x=40}mattered.",
-		"* And most importantly...",
-		"* I have failed to take this\n{offset_x=40}one human child down...",
-		"* ... until now.",
-		"{voice=Flowey}* ...",
-		"{voice=Flowey}* Well, as grim as this\n{offset_x=40}situation turned out to\n{offset_x=40}be...",
-		"{voice=Flowey}* Look at the brighter\n{offset_x=40}side of it!",
-		"{voice=Flowey}* You finally managed to\n{offset_x=40}put an end to this human's\n{offset_x=40}reign of death!",
-		"{voice=Flowey}* And you stopped from\n{offset_x=40}fully exterminating all\n{offset_x=40}monster kind!",
-		"* ...",
-		"* I believe you're right.",
-		"* Well, since we are\n{offset_x=40}here now..",
-		"* I believe it's finally\n{offset_x=40}time."
-		],
-	"surface_bye": [
-		"* Alphys?",
-		"* Let the monsters get\n{offset_x=40}ready, it's time to\n{offset_x=40}move to the surface."
-		]
-	}
+    "secret": [
+        "WOW YOU FOUND A SECRET!!!"
+    ],
+    "skip": [
+        "[color=#ffff0055]Double-Tap to Skip[/color]",
+        "[color=#ffff0055]Tap to Skip[/color]"
+    ],
+    "lastcorridor_firstenc": [
+        "* heya.",
+        "* you've been busy, huh?",
+        "* heh heh heh... as always.",
+        "* so, i've got a question\n{offset_x=40}for ya.",
+        "* but this time, it's a\n{offset_x=40}different one.",
+        "* how do you think your\n{offset_x=40}actions have changed this\n{offset_x=40}world?",
+        "* still not very outspoken,\n{offset_x=40}eh?",
+        "* well, it doesn't matter\n{offset_x=40}anyway.",
+        "* you can drop the act now.\n{offset_x=40}i already know everything.",
+        "* and what i am gonna do now?",
+        "* well, you will see very\n{offset_x=40}soon.",
+        "* ...{sound=off}",
+        "{call=Underworld:skiplabeldie}{call=Underworld:aggression}* let's just get to the\n{offset_x=40}point."
+    ],
+    "lastcorridor_repeat": [
+        "* hey.",
+        "* that expression that you're\n{offset_x=40}wearing...",
+        "* it's the same expression i've\n{offset_x=40}seen multiple times\n{offset_x=40}before.",
+        "* heh...{sound=off}",
+        "{call=Underworld:skiplabeldie}{call=Underworld:aggression}* let's just get to the\n{offset_x=40}point."
+    ],
+    "pacifist_hall": [
+        "* i’m glad this is finally\n{offset_x=40}over, after so long...",
+        "* we can put this nightmare\n{offset_x=40}to an end.",
+        "* i trust you to make things\n{offset_x=40}right once you go back.",
+        "* goodbye kid."
+    ],
+    "throneroom": [
+        "* Gotcha!",
+        "* What? Did you really think\n{offset_x=40}that I would let you go\n{offset_x=40}that easily?",
+        "* Oh please!",
+        "* You would never forget\n{offset_x=40}about your best friend,\n{offset_x=40}would you?",
+        "* Well...",
+        "* So much for trying to be\n{offset_x=40}by your side.",
+        "* Anyway, I brought you a\n{offset_x=40}little surprise!",
+        "* While you were fighting\n{offset_x=40}smiley trashbag right\n{offset_x=40}there...",
+        "* The king himself has\n{offset_x=40}spectated you all along!",
+        "* Aaand he also heard the\n{offset_x=40}best parts!",
+        "* Isn't that right?"
+    ],
+    "throneroom_asgorejoins": [
+        "* Sigh...",
+        "* Indeed.",
+        "{voice=Flowey}* However, it's pretty\n{offset_x=40}unfortunate for you, pal.",
+        "{voice=Flowey}* This is the end of your\n{offset_x=40}journey!",
+        "{voice=Flowey}* Golly, and to think that\n{offset_x=40}you have wasted all\n{offset_x=40}your efforts...",
+        "{voice=Flowey}* Just to get to the\n{offset_x=40}ending...",
+        "{voice=Flowey}* Well, there you have it.\n{offset_x=40}It's a dead end!",
+        "* Let's just get this over\n{offset_x=40}with.",
+        "{call=/root/Underworld:asgorerotatepls}* ...",
+        "* Quite frankly...\n{offset_x=40}I never wanted to do this\n{offset_x=40}again.",
+        "* But it's obvious by now...",
+        "* You have no chance at redemption.",
+        "* Everywhere you went,\n{offset_x=40}you sought destruction,\n{offset_x=40}and havoc.",
+        "* And each and every\n{offset_x=40}moment...",
+        "* It was MY kind who endured\n{offset_x=40}all that suffering.",
+        "* But now...",
+        "* I'm willing to put an end\n{offset_x=40}to this, once and for all.",
+        "* ..."
+    ],
+    "throneroom_asgoreballsheskiller": [
+        "* Farewell, human."
+    ],
+    "surface": [
+        "* ...",
+        "* (Sigh)",
+        "{voice=Flowey}* You don't seem very\n{offset_x=40}content with your\n{offset_x=40}accomplishment.",
+        "{voice=Flowey}* I thought reaching the\n{offset_x=40}surface was your primary\n{offset_x=40}goal.",
+        "{voice=Flowey}* Did something happen\n{offset_x=40}to that?",
+        "* Yes...",
+        "* Getting to the surface\n{offset_x=40}was my primary goal...",
+        "* And I have finally managed\n{offset_x=40}to destroy the barrier\n{offset_x=40}after a very...",
+        "* Very long time...",
+        "* ...",
+        "* But, as if that barely\n{offset_x=40}even matters anymore.",
+        "* I've lost hundreds of\n{offset_x=40}innocent monsters...",
+        "* To a child, whose sole\n{offset_x=40}objective was to\n{offset_x=40}destroy...",
+        "* And eradicate each and\n{offset_x=40}every thing they saw.",
+        "* And what's even more\n{offset_x=40}unfortunate is...",
+        "* That it's not only their\n{offset_x=40}fault. But mine as well.",
+        "* If only I had taken action\n{offset_x=40}much earlier...",
+        "* Maybe things wouldn't\n{offset_x=40}look so grim right\n{offset_x=40}now.",
+        "* ...",
+        "* Whatever that skeleton\n{offset_x=40}said earlier...\n{offset_x=40}he was right.",
+        "* All this time, I barely\n{offset_x=40}have done anything\n{offset_x=40}to prevent this.",
+        "* I have failed to save my\n{offset_x=40}kind from mass-genocide.",
+        "* I have failed to take\n{offset_x=40}action when it truly\n{offset_x=40}mattered.",
+        "* And most importantly...",
+        "* I have failed to take this\n{offset_x=40}one human child down...",
+        "* ... until now.",
+        "{voice=Flowey}* ...",
+        "{voice=Flowey}* Well, as grim as this\n{offset_x=40}situation turned out to\n{offset_x=40}be...",
+        "{voice=Flowey}* Look at the brighter\n{offset_x=40}side of it!",
+        "{voice=Flowey}* You finally managed to\n{offset_x=40}put an end to this human's\n{offset_x=40}reign of death!",
+        "{voice=Flowey}* And you stopped them from\n{offset_x=40}fully exterminating all of\n{offset_x=40}monster kind!",
+        "* ...",
+        "* I believe you're right.",
+        "* Well, since we are\n{offset_x=40}here now..",
+        "* I believe it's finally\n{offset_x=40}time."
+    ],
+    "surface_bye": [
+        "* Alphys?",
+        "* Let the monsters get\n{offset_x=40}ready, it's time to\n{offset_x=40}move to the surface."
+    ]
+}
