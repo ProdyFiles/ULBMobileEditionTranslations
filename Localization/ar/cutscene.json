@@ -1,1 +1,29 @@
-{}
+{
+    "phase1dot5_part_1": [
+        "...",
+        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}انظر إلى هذا",
+        "{call=Enemy:head_anim:why}أستطيع أن أرى من نظرة\nعينيك أن هذا ليس\nمألوفًا لك كثيرًا.",
+        "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}ما زلتَ تملكُني."
+    ],
+    "phase1dot5_part_2": [
+        "كيف لك أنت، من بين كل\n«الأشياء»، أن تفهم هذا؟",
+        "هل تريد أن تعرف لماذا\nاستسلمتُ للتو؟",
+        "{call=Enemy:head_anim:why}لماذا أصبحتُ «كسولًا»؟",
+        "{call=Enemy:head_anim:Saddo3 Bleed}*هف*",
+        "{call=Enemy:head_anim:EyesClosed Bleed}لا جدوى من ذلك. فمهما\nحدث، ستتحطم الآمال والأحلام\nوتعود إلى الصفر.",
+        "يبدو أن الوحوش أمثالنا\nموجودة فقط لتنحني\nلإرادتك، وكأنك\nإلهٌ ما.",
+        "إما أنهم موجودون فقط\nليكونوا شخصيات ثانوية في\nرحلتك العظيمة للغاية...",
+        "{call=Cutscene:spritecheck:1}{call=Enemy:head_anim:why}أو أنهم موجودون\nفقط ليموتوا."
+    ],
+    "phase1dot5_part_3": [
+        "{call=Enemy:head_anim:why}ألا يثير ذلك غضبك\nولو قليلًا؟",
+        "معاناتنا من أجل متعتك؟",
+        "{call=Enemy:head_anim:Saddo3 Bleed}إله.",
+        "متى سيأتي يومٌ نحظى فيه بنهاية\nجيدة؟",
+        "{call=Enemy:head_anim:EyesClosed Bleed}…",
+        "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}؟!"
+    ],
+    "phase1dot5_part_4": [
+        "{call=Cutscene:destroyhp}{call=Enemy:head_anim:getting started wink}هه."
+    ]
+}
