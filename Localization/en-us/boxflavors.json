@@ -21,7 +21,7 @@
 		"* Just keep attacking.",
 		"* Sans is preparing a very\n{offset_x=32}powerful attack.",
 		"* Just keep attacking.",
-		"* Sans is sparing you.",
+		"* Sans is sparing you."
 	],
 	"flavor_text_p2": [
 		"* Error!",
@@ -46,7 +46,7 @@
 		"* Just keep attacking.",
 		"* Sans is preparing a very\n{offset_x=32}powerful attack.",
 		"* Just keep attacking.",
-		"* Sans is sparing you.",
+		"* Sans is sparing you."
 	],
 	"flavor_text_p3": [
 		"* Error!",
@@ -71,6 +71,6 @@
 		"* Just keep attacking.",
 		"* Just keep attacking.",
 		"* Just keep attacking.",
-		"* Just keep attacking.",
+		"* Just keep attacking."
 	],
 }
