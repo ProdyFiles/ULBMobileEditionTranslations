@@ -20,20 +20,20 @@
 		"* what i am gonna do now?",
 		"* well, you will see very\n{offset_x=40}soon.",
 		"* ...{sound=off}",
-		"{call=Underworld:skiplabeldie}{call=Underworld:aggression}* let's just get to the\n{offset_x=40}point.",
+		"{call=Underworld:skiplabeldie}{call=Underworld:aggression}* let's just get to the\n{offset_x=40}point."
 		],
 	"lastcorridor_repeat": [
 		"* hey.",
 		"* that expression you're\n{offset_x=40}having...",
 		"* is the same expression i\n{offset_x=40}saw multiple of times\n{offset_x=40}before.",
 		"* heh...{sound=off}",
-		"{call=Underworld:skiplabeldie}{call=Underworld:aggression}* let's just get to the\n{offset_x=40}point.",
+		"{call=Underworld:skiplabeldie}{call=Underworld:aggression}* let's just get to the\n{offset_x=40}point."
 		],
 	"pacifist_hall": [
 		"* i’m glad this is finally\n{offset_x=40}over, after so long...",
 		"* we can put this nightmare\n{offset_x=40}to an end.",
 		"* i trust you to make things\n{offset_x=40}right once you go back.",
-		"* goodbye kid.",
+		"* goodbye kid."
 		],
 
 	"throneroom": [
@@ -108,10 +108,10 @@
 		"* ...",
 		"* I believe you're right.",
 		"* Well, since we are\n{offset_x=40}here now..",
-		"* I believe it's finally\n{offset_x=40}time.",
+		"* I believe it's finally\n{offset_x=40}time."
 		],
 	"surface_bye": [
 		"* Alphys?",
-		"* Let the monsters get\n{offset_x=40}ready, it's time to\n{offset_x=40}move to the surface.",
+		"* Let the monsters get\n{offset_x=40}ready, it's time to\n{offset_x=40}move to the surface."
 		],
 	}
