@@ -1,0 +1,63 @@
+{
+	"phase1dot5_part_1": [
+		"...",
+		"{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}huh, look at that.",
+		"{call=Enemy:head_anim:why}i can tell by the look in\nyour eyes that this isn't\ntoo familiar.",
+		"{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}you still got me."
+	],
+	"phase1dot5_part_2": [
+		"how could you of all\n\"things\" understand this?",
+		"wanna know why i've just\ngiven up?",
+		"{call=Enemy:head_anim:why}why i've become \"lazy\"?",
+		"{call=Enemy:head_anim:Saddo3 Bleed}*huff*",
+		"{call=Enemy:head_anim:EyesClosed Bleed}there's just no point. no\nmatter what, hopes and\ndreams will always shatter\nand fall back to zero.",
+		"monsters like us seem\nto be there only to bend\nto your will as if you're\nsome sort of god.",
+		"they're either there to\nact as side characters on\nyour oh-so magnificent\njourney...",
+		"{call=Cutscene:spritecheck:1}{call=Enemy:head_anim:why}or they're just there\nto die."
+	],
+	"phase1dot5_part_3": [
+		"{call=Enemy:head_anim:why}doesn't that get under\nyour skin in any way?",
+		"our suffering for your\npleasure?",
+		"{call=Enemy:head_anim:Saddo3 Bleed}god.",
+		"when will ever be a good\nending?",
+		"{call=Enemy:head_anim:EyesClosed Bleed}...",
+		"{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}?!"
+	],
+	"phase1dot5_part_4": [
+		"{call=Cutscene:destroyhp}{call=Enemy:head_anim:getting started wink}heh.",
+		"{call=Cutscene:johnturnonthemusic}{call=Cutscene:hidesans}{call=Enemy:head_anim:getting started}{call=Enemy:legs_anim:Normal}guess i have another\nshot at you, huh?",
+		"there's no point in giving\nup at this point.",
+		"{call=Enemy:body_anim:2}{call=Cutscene:showsans}and i can't screw up this\nlast chance i've been\ngiven.",
+		"no matter what it takes...",
+		"i'll bring you to justice.",
+		"i'll show you killing you\nisn't impossible.",
+		"{call=Cutscene:showmeyourgradi}and i will make you suffer\nwhat we felt.",
+		"so, kiddo, get ready...",
+		"{call=Enemy:eyesglow}{call=Enemy:head_anim:MAD LAD}because you're about to\nget dunked on much\nharder than before."
+	],
+
+	"phase2dot5_part_1": [
+		"who am i kiding?",
+		"even if i tried harder,\ni still can't beat you.",
+		"cause' you're determined to\ngo forward...",
+		"and you won't stop until\nyou finish your \"goal\"."
+	],
+	"phase2dot5_part_2": [
+		"i have given up hope now.",
+		"i can't go any further...",
+		"i have failed to stop you,\nkid.",
+		"{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}sorry everyone, guess i'm still\nthat lazy skeleton after all."
+	],
+	
+	"phase3_part_1": [
+		"Can you imagine it?",
+		"A world in which everything is\nat peace.",
+		"A world, in which no one has to\ndie."
+	],
+	"phase3_part_2": [
+		"A perfect world like that can\nexist..."
+	],
+	"phase3_part_3": [
+		"Without you."
+	]
+}

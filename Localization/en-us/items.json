@@ -1,0 +1,25 @@
+{
+	"items": {
+		"Noodles": {
+			"name": "Noodles",
+			"eat": "* You ate the Noodles.\n* You recovered {hp} HP!"
+		},
+		"L.Hero": {
+			"name": "L.Hero",
+			"eat": "* You ate the L.Hero.\n* You recovered {hp} HP!"
+		},
+		"Steak": {
+			"name": "Steak",
+			"eat": "* You ate the Steak.\n* You recovered {hp} HP!"
+		},
+		"Pie": {
+			"name": "Pie",
+			"eat": "* You ate the Pie.\n* Your HP was maxed out."
+		},
+		"S.Piece": {
+			"name": "S.Piece",
+			"eat": "* You ate the S.Piece.\n* You recovered {hp} HP!"
+		}
+	},
+	"item_page_label": "PAGE",
+}

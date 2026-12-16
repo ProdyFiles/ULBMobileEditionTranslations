@@ -1,0 +1,14 @@
+{
+	"game_over_elements": [
+		"GAME",
+		"OVER"
+	],
+	"game_over_text": [
+		"Very Interesting...",
+		"Haven't given up yet?",
+		"Well, let's see if you will\nchange."
+	],
+	"game_over_options": [
+		"Reset",
+		"Menu"]
+}

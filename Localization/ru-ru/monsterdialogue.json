@@ -1,0 +1,197 @@
+{
+	"monster_string_0": [
+		"какой прекрасный\nснаружи денёк,\nвпрочем, как\nи всегда.",
+		"птички поют,\nцветочки\nблагоухают...",
+		"в такие дни\nтакие монстры,\nкак я...",
+		"{call=/root/engine:_flick_first}{call=../..:head_anim:Serious}{wait=0.3}{sound=off}{font=GulimChe}Больше Не\nМогут Сидеть\nСложа Руки.{font=Comic Sans MS}"
+		],	
+	"monster_string_1": [
+		"{call=../..:head_anim:LookLeft}{sound=on}приятно вспомнить\nбылое...\nнаверное.",
+		"{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}но это только\nначало."
+		],
+	"monster_string_2": [
+		"{call=../..:head_anim:EyesClosed}хех, хех, хех... ",
+		"{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}ты же знаешь,\nчто я не буду\nпросто стоять и\nтерпеть это, верно?",
+		"{call=../..:head_anim:Saddo1}{call=../..:torso_anim:Normal}я думал, у тебя\nхватит ума так\nне делать."
+	],
+	"monster_string_3": [
+		"{call=../..:head_anim:EyesClosed}знаешь, до этого\nмомента я на самом\nделе никогда не\nпонимал, чем ты\nзанимаешься."
+	],
+	"monster_string_4": [
+		"{call=../..:head_anim:EyesClosed}я мог догадаться об\nэтом по выражению\nтвоего лица, всегда,\nкогда видел тебя."
+	],
+	"monster_string_5": [
+		"{call=../..:head_anim:EyesClosed}но теперь всё\nстало ещё страннее."
+	],
+	"monster_string_6": [
+		"{call=../..:head_anim:LookLeft}некто заглядывал\nсегодня.",
+		"{call=../..:head_anim:EyesClosed}и он рассказал мне,\nну, всё, что я\nтеперь знаю."
+	],
+	"monster_string_7": [
+		"{call=../..:head_anim:EyesClosed}твои действия,\nтвои пределы...",
+		"{call=../..:head_anim:Saddo1}всё это не просто\nтак, понимаешь?"
+	],
+	"monster_string_8": [
+		"{call=../..:head_anim:Saddo1}и всё сводится к\nтому, что ты\nзаигрался куда\nсильнее, чем сам\nдумаешь."
+	],
+	"monster_string_9": [
+		"{call=../..:head_anim:EyesClosed}даже когда ты уже\nдобился своего...",
+		"{call=../..:head_anim:EyesClosed}добрался до короля\nи всё такое...\nно ты всё равно\nпродолжил.",
+		"{call=../..:head_anim:Saddo1}даже когда там\nособо не на что было\nсмотреть."
+	],
+	"monster_string_10": [
+		"{call=../..:sweat_anim:0}{call=/root/engine:pause_theme}{call=../..:head_anim:Normal}ах да, и\nперед тем, как ты\nпришёл сюда...",
+		"{call=../..:head_anim:Normal}он научил меня\nкое-чему, чего\nраньше не было\nв моём арсенале.",
+		"{call=../..:head_anim:LookLeft}я опробую это\nпрямо\nсейчас.",
+		"{call=../..:head_anim:Wink}это задержит\nтебя на какое-то\nвремя."
+	],
+	"monster_string_11": [
+		"{call=../..:head_anim:LookLeft}шустро ты...",
+		"{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}что ж, пора\nсравнять шансы\nв этой игре."
+	],
+	"monster_string_12": [
+		"{call=../..:head_anim:EyesClosed}*вздох*",
+		"{call=../..:head_anim:Saddo1}зачем ты\nпродолжаешь\nвсё это?"
+	],
+	"monster_string_13": [
+		"{call=../..:head_anim:Saddo1}есть куча\nдругих дел,\nкоторыми ты мог\nбы заняться.",
+		"{call=../..:head_anim:LookLeft}могу даже\nсписочек тебе\nнакидать."
+	],
+	"monster_string_14": [
+		"{call=../..:head_anim:really?}и чёрт, если уж\nдаже тот незнакомец\nвстревожился из-за\nтвоих поступков...",
+		"{call=../..:head_anim:EyesClosed}то в этот раз\nты точно зашёл\nслишком далеко."
+	],
+	"monster_string_15": [
+		"{call=../..:head_anim:Serious}и это ещё одна\nпричина, почему\nтебе пора бы уже\nостановиться."
+	],
+	"monster_string_16": [
+		"{call=../..:head_anim:EyesClosed}предупреждаю тебя,\nмалой.",
+		"{call=../..:head_anim:EyesClosed}если ты не\nостановишься после\nэтой атаки...",
+		"{call=../..:head_anim:LookLeft}мне придётся\nпойти на крайние\nмеры.",
+		"{call=../..:head_anim:Serious}и я не\nшучу."
+	],
+	"monster_string_17": [
+		"{call=../..:head_anim:really?}не прокатило, да?",
+		"{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}ну, я попробовал.",
+		"{call=../..:head_anim:EyesClosed}{call=../..:torso_anim:Normal}надеюсь, ты\nк этому\nготов...",
+		"{call=../..:head_anim:Serious}потому что ты\nтолько что сорвал\nбилет в один\nконец."
+	],
+	"monster_string_18": [
+		"{call=../..:head_anim:Saddo1}всё это было\nсовсем не\nобязательно,\nпонимаешь?",
+		"{call=../..:head_anim:EyesClosed}я не хотел этого\nделать, но ты\nменя вынудил.",
+		"{call=../..:head_anim:Saddo2}неужели ты\nправда хотел\nэтого?"
+	],
+	"monster_string_19": [
+		"{call=../..:head_anim:Saddo1}\"что-то\nновенькое\" ?",
+		"{call=../..:head_anim:EyesClosed}это не\nприятный сюрприз.",
+		"{call=../..:head_anim:EyesClosed}это предупреждение.",
+		"{call=../..:head_anim:EyesClosed}если не\nостановишься\nсейчас..",
+		"{call=../..:head_anim:Serious}дела пойдут\nсовсем хреново."
+	],
+	"monster_string_20": [
+		"{call=../..:head_anim:Saddo1}прямо сейчас мы\nмогли бы уплетать\nхот-доги и\nпирог.",
+		"{call=../..:head_anim:LookLeft}может, даже пару\nтупых каламбуров.\nу меня их вагон.",
+		"{call=../..:head_anim:Saddo1}славно было бы,\nправда?",
+		"{call=../..:head_anim:Saddo3}ну...\nтот шанс мы\nдавно упустили.",
+		"{call=../..:head_anim:Funny}в общем, ты\nдалеко зашёл,\nда?",
+		"{call=../..:head_anim:EyesClosed}к твоему сожалению,\nприятного тут будет\nмало.",
+		"{call=../..:head_anim:Wink}и не жди мою\n\"специальную атаку\".",
+		"{call=../..:head_anim:Serious}этот трюк со\nмной больше не\nпрокатит.",
+		"{call=../..:head_anim:EyesClosed}{call=../..:torso_anim:Shrug}что ж, была\nне была."
+	],
+	"monster_string_21": [
+		"{call=/root/engine:pause_theme}{call=../..:head_anim:EyesClosed}{call=../..:body_anim:2}эй, малой...",
+		"{call=../..:head_anim:Sweat Saddo1}не против сделать\nнебольшой перерыв?",
+		"{call=../..:head_anim:Sweat Saddo1}мне бы он сейчас\nточно не помешал.",
+		"{call=../..:head_anim:Sweat Saddo1}уф-ф...\nфуф-ф...",
+		"{call=/root/engine:spare_theme}{call=../..:head_anim:EyesClosed}...",
+		"{call=../..:head_anim:EyesClosed}послушай, малой.",
+		"{call=../..:head_anim:Saddo3}это не идёт\nни в какие\nворота, и мы\nоба знаем это.",
+		"{call=../..:head_anim:Saddo3}и тот незнакомец,\nчто наблюдает за\nнами прямо сейчас...",
+		"{call=../..:head_anim:Saddo3}он бы, пожалуй,\nс этим согласился.",
+		"{call=../..:head_anim:Sweat Saddo1}спрошу тебя\nв последний\nраз.",
+		"{call=../..:head_anim:EyesClosed}зачем ты\nэто делаешь?",
+		"{call=../..:head_anim:Sweat Saddo1}потому что\nты несчастен?",
+		"{call=../..:head_anim:Sweat Saddo1}из-за какой-то\nжажды власти?",
+		"{call=../..:head_anim:Saddo3}или это какая-то\nшутка для своих,\nв которую я не\nвъезжаю?",
+		"{call=../..:head_anim:Saddo3}в любом случае,\nтебе правда пора\nостановиться.",
+		"{call=../..:head_anim:EyesClosed}все монстры,\nдаже те, кто\nпытался тебя\nзащитить...",
+		"{call=../..:head_anim:Sweat Saddo1}они погибли по\nтвоей вине, безо\nвсякой на то веской\nпричины.",
+		"{call=../..:head_anim:Sweat Saddo1}...",
+		"{call=../..:head_anim:EyesClosed}*вздох*",
+		"{call=../..:head_anim:Saddo3}прозвучит\nглупо...",
+		"{call=../..:head_anim:Saddo3}слушай, может,\nмы просто не успели\nпонять друг\nдруга.",
+		"{call=../..:head_anim:Sweat Saddo1}может, всё, что\nтебе нужно - это\nнемного принятия.",
+		"{call=../..:head_anim:Sweat Saddo1}так что в этот\nраз я тебе\nпомогу.",
+		"{call=../..:head_anim:Normal}но первый шаг\nдолжен сделать\nименно ты,\nладно?",
+		"{call=../..:head_anim:Wink}давай, малой.\nя в тебя\nверю."
+	],
+	"monster_string_22": [
+		".  .  .",
+	],
+	
+	"monster_string_phase2_0": [
+		"{call=../..:head_anim:EyesClosed_P2}хех.",
+		"{call=../..:head_anim:Wink_P2}{call=../..:torso_anim:Shrug_P2}не думай, что я\nтак просто подохну.",
+		"{call=../..:head_anim:Serious_P2}{call=../..:torso_anim:Normal_P2}я убью тебя,\nчего бы мне это\nни стоило."
+	],
+	"monster_string_phase2_1": [
+		"{call=../..:head_anim:EyesClosed_P2}знаешь, чем больше\nты сражаешься, тем\nбольше я\nсопротивляюсь...",
+		"{call=../..:head_anim:EyesClosed_P2}чем больше ты\nуклоняешься, тем\nсложнее становятся\nатаки.",
+		"{call=../..:head_anim:Wink_P2}держи это в своей\nголове."
+	],
+	"monster_string_phase2_2": [
+		"{call=../..:head_anim:EyesClosed_P2}я до сих пор\nне понимаю...",
+		"{call=../..:head_anim:heh._P2}какого чёрта тебе\nнужно?"
+	],
+	"monster_string_phase2_3": [
+		"{call=../..:head_anim:EyesClosed_P2}ты бьёшься\nснова и снова...",
+		"{call=../..:head_anim:ANGRY EyesClosed_P2}но на кой хрен?"
+	],
+	"monster_string_phase2_4": [
+		"{call=../..:head_anim:heh._P2}тебе ещё не\nнадоела эта\nшарманка?",
+		"{call=../..:head_anim:Serious_P2}хотя бы... немного?"
+	],
+	"monster_string_phase2_5": [
+		"{call=../..:sweat_anim:0}{call=../..:head_anim:EyesClosed_P2}на твоём месте\nя бы просто\nостановился.",
+		"{call=../..:head_anim:Wink_P2}расслабился бы,\nпередохнул...",
+		"{call=../..:head_anim:Angry Eyesclosed_P2}и, может, даже\nзавёл бы себе\nновых друзей?"
+	],
+	"monster_string_phase2_6": [
+		"{call=../..:head_anim:EyesClosed_P2}но, конечно же,\nесть ты.",
+		"{call=../..:head_anim:Angry Eyesclosed_P2}который решителен\nпродолжать идти\nи сбрасывать.",
+		"{call=../..:head_anim:Serious_P2}{call=../..:torso_anim:Shrug_P2}малой, любящий\nубивать и умирать\nстолько же раз.",
+		"{call=../..:head_anim:EyesClosed_P2}{call=../..:torso_anim:Normal_P2}...\nну ты и урод."
+	],
+	"monster_string_phase2_7": [
+		"{call=../..:head_anim:EyesClosed_P2}если бы ты хоть\nраз пошёл по\nмирному пути...",
+		"{call=../..:head_anim:EyesClosed_P2}ты бы услышал\nот меня...",
+		"{call=../..:head_anim:Serious_P2}\"ты будешь убит\nтам же, где и\nстоишь.\"",
+		"{call=../..:head_anim:Wink_P2}что ж, так и будет,\nесли ты не сделаешь\nсброс."
+	],
+	"monster_string_phase2_8": [
+		"{call=../..:head_anim:AngrySerious_P2}валяй, продолжай\nнарываться.",
+		"{call=../..:head_anim:Serious_P2}ты же просто\n\"умираешь\" от\nжелания увидеть мою\nфинальную атаку.",
+		"{call=../..:head_anim:EyesClosed_P2}хорошо бы тебе\nсделать сброс...",
+		"{call=../..:head_anim:AngrySerious_P2}потому что\nшутки кончились."
+	],
+	"monster_string_phase2_9": [
+		"{call=../..:head_anim:EyesClosed_P2}хах.",
+		"{call=../..:head_anim:Wink_P2}{call=../..:torso_anim:Shrug_P2}что ж, я\nпредупреждал.",
+		"{call=../..:head_anim:ANGRY EyesClosed_P2}{call=../..:torso_anim:Normal_P2}с меня хватит\nвсего этого.",
+		"{call=../..:head_anim:AngrySerious_P2}клянусь богом,\nесли он вообще\nесть...",
+		"{call=../..:head_anim:ANGRY EyesClosed_P2}я устрою тебе\nсущий ад.",
+		"{call=../..:head_anim:Serious_P2}{font=GulimChe}{cancel_skip=off}{sound=off}ПРЯМ\nКАК\nТЫ\nИ ПРОСИЛ."
+	],
+	
+	"monster_string_phase3_0": [
+		"{call=../..:head_anim:???_P3}...",
+		"{font=GulimChe}{call=/root/engine:enigma_intro}{voice=gast3}{call=../..:head_anim:EyesClosed Bleed}Наконец-то.",
+		"{font=GulimChe}{voice=gast3}{call=../..:head_anim:Serious_P3}Наконец я снова\nобрёл\nсвязь.",
+		"{font=GulimChe}{voice=gast3}Я так давно не\nчувствовал себя\nнастолько...\nживым.",
+		"{font=GulimChe}{voice=gast3}Я так долго ждал\nвстречи с\nтобой...",
+		"{font=GulimChe}{voice=gast3}...Аномалия.",
+		"{font=GulimChe}{voice=gast3}Ради одного этого\nшанса встретиться\nлицом к лицу.",
+		"{font=GulimChe}{voice=gast3}Пора твоей \"игре\"\nподойти к концу..."
+	],
+}

@@ -1,0 +1,63 @@
+{
+	"phase1dot5_part_1": [
+		"...",
+		"{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}хм, надо же.",
+		"{call=Enemy:head_anim:why}по твоим глазам видно,\nчто с таким ты ещё не\nсталкивался.",
+		"{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}ты всё равно меня подловил."
+	],
+	"phase1dot5_part_2": [
+		"да как такое \"существо\",\nкак ты, вообще может это\nпонять?",
+		"хочешь знать, почему я\nпросто сдался?",
+		"{call=Enemy:head_anim:why}почему я стал \"ленивым\"?",
+		"{call=Enemy:head_anim:Saddo3 Bleed}*уф-ф*",
+		"{call=Enemy:head_anim:EyesClosed Bleed}в этом просто нет смысла.\nчто бы ни случилось,\nнадежды и мечты всегда\nразобьются и откатятся\nк нулю.",
+		"монстры вроде нас, видать,\nнужны лишь для того, чтобы\nплясать под твою дудку,\nсловно ты тут бог.",
+		"они либо массовка в твоём\nраспрекрасном путешествии...",
+		"{call=Cutscene:spritecheck:1}{call=Enemy:head_anim:why}либо просто пушечное мясо\nна убой."
+	],
+	"phase1dot5_part_3": [
+		"{call=Enemy:head_anim:why}неужели тебя это ничуть\nне коробит?",
+		"наши страдания ради твоих\nпотех?",
+		"{call=Enemy:head_anim:Saddo3 Bleed}боже.",
+		"когда уже наступит\nсчастливый конец?",
+		"{call=Enemy:head_anim:EyesClosed Bleed}...",
+		"{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}?!"
+	],
+	"phase1dot5_part_4": [
+		"{call=Cutscene:destroyhp}{call=Enemy:head_anim:getting started wink}хех.",
+		"{call=Cutscene:johnturnonthemusic}{call=Cutscene:hidesans}{call=Enemy:head_anim:getting started}{call=Enemy:legs_anim:Normal}похоже, у меня есть ещё\nодна попытка тебя\nприкончить, а?",
+		"теперь уже нет смысла\nсдаваться.",
+		"{call=Enemy:body_anim:2}{call=Cutscene:showsans}и я не имею права\nпросрать этот последний\nшанс, что мне дали.",
+		"чего бы это ни стоило...",
+		"я свершу над тобой\nправосудие.",
+		"я покажу тебе, что убить\nтебя - не такая уж\nневыполнимая задача.",
+		"{call=Cutscene:showmeyourgradi}и ты испытаешь на себе всё,\nчто чувствовали мы.",
+		"так что, малой,\nприготовься...",
+		"{call=Enemy:eyesglow}{call=Enemy:head_anim:MAD LAD}ведь сейчас тебя уделают\nкуда сильнее, чем в прошлый\nраз."
+	],
+
+	"phase2dot5_part_1": [
+		"кого я обманываю?",
+		"выложись я хоть на полную, мне\nтебя всё равно не победить.",
+		"потому что ты полон решимости\nидти вперёд...",
+		"и не остановишься, пока\nне достигнешь своей \"цели\"."
+	],
+	"phase2dot5_part_2": [
+		"теперь у меня не осталось\nнадежды.",
+		"я не могу продолжать\nдальше...",
+		"я не смог тебя остановить,\nмалой.",
+		"{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}простите все, похоже, я так\nи остался ленивым скелетом."
+	],
+	
+	"phase3_part_1": [
+		"Можешь ли ты это представить?",
+		"Мир, в котором царит покой.",
+		"Мир, где никому не нужно\nумирать."
+	],
+	"phase3_part_2": [
+		"Такой идеальный мир может\nсуществовать..."
+	],
+	"phase3_part_3": [
+		"Но без тебя."
+	]
+}
