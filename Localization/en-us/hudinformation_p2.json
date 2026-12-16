@@ -1,15 +1,15 @@
 {
-	"act_commands_p2": [
-		"* Check",
-		"* Insult"
-		],
-	"act_flavor_1_p2": [
-		"* SANS 1 ATK 10 DEF\n* Still the easiest enemy.\n* ...",
-		"* He is now much serious than\n{offset_x=32}before."
-		],
-	"act_flavor_2_p2": [
-		"* You told Sans he is nothing\n{offset_x=32}against you.",
-		"{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Wink_P2}* He started laughing.\n* Yet he ignored you again."
-		],
-	"miss_p2": "BLOCKED"
+    "act_commands_p2": [
+        "* Check",
+        "* Insult"
+    ],
+    "act_flavor_1_p2": [
+        "* SANS 1 ATK 10 DEF\n* Still the easiest enemy.\n* ...",
+        "* He is much more serious now than\n{offset_x=32}before."
+    ],
+    "act_flavor_2_p2": [
+        "* You tell Sans that he is nothing\n{offset_x=32}against you.",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Wink_P2}* He started laughing.\n* Yet he ignored you again."
+    ],
+    "miss_p2": "BLOCK"
 }
