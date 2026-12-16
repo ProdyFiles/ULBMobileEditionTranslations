@@ -1,95 +1,93 @@
 {
-	"menu_buttons": [
-		"START",
-		"EXTRAs",
-		"CONFIG",
-		"QUIT"
-		],
-	"back": [
-		"Tap to Return"
-		],
-	"tabs": [
-		"-SELECT THE PHASE-",
-		"-CONFIGURATION-"
-		],
-	"eras": [
-		"LEGACY ERA",
-		"CANON ERA",
-		"BETA ERA",
-		"ALPHA ERA"
-		],
-	"enterextras": [
-		"Welcome to EXTRAs!"
-	],
-	"characters": [
-		"Sans (Legacy)\nATK 1 DEF 1\nThis time he will\ntry his best to\nstop you!",
-		"Sans (Canon)\nATK 1 DEF 1\nThis time he will\ntry his best to\nstop you!",
-		"Sans (Beta)\nATK 1 DEF 1\nThis time he will\ntry his best to\nstop you!",
-		"Sans (Alpha)\nATK 1 DEF 1\nThis time he will\ntry his best to\nstop you!",
-		"Papyrus\nATK 20 DEF 30\nWhat a poor\nskeleton...",
-		"Gaster\nATK ?? DEF ??\n?????????????\n???????"
-		],
-	"membersplash": [
-		"Select a Team Member:"
-		],
-	"spriters": [
-		"Sprite by\nSzkraft220",
-		"Sprite by\nLit",
-		"Sprite by\nMrky",
-		"Sprite by\nZerJox",
-		"Sprite by\nSubRaiN",
-		"Sprite by\nMegaloSans"
-		],
-	"pagelabel": [
-		"PAGE"
-		],
-	"settingslist": [
-		"Main Settings",
-		"Volume Setup",
-		"Quality",
-		"Complexity",
-		"Data"
-		],
-	"configureoptions": [
-		"Debug Mode: ",
-		"Change Controls...",
-		"Language:",
-
-		"Main Volume:",
-		"OST Volume:",
-		"SFX Volume:",
-
-		"Theme:",
-		"Use Flashlight:",
-		"Shaders:",
-		"Phase 3 SFX:"
-		],
-	"controltype": [
-		"Stick",
-		"D-pad",
-		"Keyboard"
-		],
-	"controleditor": [
-		"APPLY",
-		"DEFAULT",
-		"CLOSE",
-		"'C' Button"
-		],
-	"lang_popup": [
-		"Language Change",
-		"Are you sure you want to change the language?\nThe game will restart.",
-		"Continue",
-		"Cancel"
-		],
-	"theme_popup": [
-		"Theme Change",
-		"Are you sure you want to change the theme?\nThe game will restart.",
-		"Continue",
-		"Cancel"
-		],
-	"themes": [
-		"Lastest",
-		"Beta",
-		"Alpha"
-		]
-	}
+    "menu_buttons": [
+        "START",
+        "EXTRAS",
+        "CONFIG",
+        "QUIT"
+    ],
+    "back": [
+        "Tap to Return"
+    ],
+    "tabs": [
+        "-PHASE SELECT-",
+        "-CONFIGURATION-"
+    ],
+    "eras": [
+        "LEGACY ERA",
+        "CANON ERA",
+        "BETA ERA",
+        "ALPHA ERA"
+    ],
+    "enterextras": [
+        "Welcome to the EXTRAs!"
+    ],
+    "characters": [
+        "Sans (Legacy)\nATK 1 DEF 1\nThis time, he will\ntry his hardest to\nstop you!",
+        "Sans (Canon)\nATK 1 DEF 1\nThis time, he will\ntry his hardest to\nstop you!",
+        "Sans (Beta)\nATK 1 DEF 1\nThis time, he will\ntry his hardest to\nstop you!",
+        "Sans (Alpha)\nATK 1 DEF 1\nThis time, he will\ntry his hardest to\nstop you!",
+        "Papyrus\nATK 20 DEF 30\nWhat a poor\nskeleton...",
+        "Gaster\nATK ?? DEF ??\n?????????????\n???????"
+    ],
+    "membersplash": [
+        "Select a Team Member:"
+    ],
+    "spriters": [
+        "Sprite by\nSzkraft220",
+        "Sprite by\nLit",
+        "Sprite by\nMrky",
+        "Sprite by\nZerJox",
+        "Sprite by\nSubRaiN",
+        "Sprite by\nMegaloSans"
+    ],
+    "pagelabel": [
+        "PAGE"
+    ],
+    "settingslist": [
+        "Main Settings",
+        "Volume Setup",
+        "Quality",
+        "Complexity",
+        "Data"
+    ],
+    "configureoptions": [
+        "Debug Mode: ",
+        "Change Controls...",
+        "Language:",
+        "Main Volume:",
+        "OST Volume:",
+        "SFX Volume:",
+        "Theme:",
+        "Use Flashlight:",
+        "Shaders:",
+        "Phase 3 SFX:"
+    ],
+    "controltype": [
+        "Stick",
+        "D-pad",
+        "Keyboard"
+    ],
+    "controleditor": [
+        "APPLY",
+        "DEFAULT",
+        "CLOSE",
+        "'C' Button"
+    ],
+    "lang_popup": [
+        "Language Change",
+        "Are you sure you want to change the current language?\nThe game will restart.",
+        "Continue",
+        "Cancel"
+    ],
+    "theme_popup": [
+        "Theme Change",
+        "Are you sure you want to change the current theme?\nThe game will restart.",
+        "Continue",
+        "Cancel"
+    ],
+    "themes": [
+        "Lastest",
+        "Beta",
+        "Alpha"
+    ]
+}
