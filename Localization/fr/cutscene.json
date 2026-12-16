@@ -1,1 +1,14 @@
-{}
+{
+    "phase1dot5_part_1": [
+        "...",
+        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}eh... ben dis donc.",
+        "{call=Enemy:head_anim:why}j'peux le voir dans ton regard\nque ce n'est pas hors\nde l'ordinaire pour toi.",
+        "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}tu m'as quand-même touché."
+    ],
+    "phase1dot5_part_2": [
+        "comment toi, de toute\n\"choses\", puisse comprendre?",
+        "tu veux savoir pourquoi\nj'ai juste abandonner?",
+        "{call=Enemy:head_anim:why}pourquoi j'suis autant \"flemmard\"?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}*ouf...*"
+    ]
+}
