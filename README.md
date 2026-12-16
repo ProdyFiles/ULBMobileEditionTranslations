@@ -38,6 +38,17 @@ Many strings contain special engine commands and variables — **keep them stric
 ### 4. Important JSON formatting tip
 * **Quotes inside text:** If you need to use quotation marks inside a dialogue line, write `\"` with a backslash or use single quotes `'...'` so you don't break the file structure.
 
+
+---
+
+## Translating Sprites & Media
+
+If you want to translate in-game sprites (buttons, banners, UI graphics) into your language:
+
+1. Check the `Media/en-us/Sprites/` folder for the original English graphics that need translation (you can also check `Media/ru-ru/Sprites/` as a reference example).
+2. Keep the **exact same filenames, image dimensions, and folder structure** (e.g., `Media/<your-language-code>/Sprites/Combat Engine/Buttons/ACT 0.png`).
+3. Submit your translated `.png` files via a **Pull Request** on GitHub or send them directly to the developer.
+
 *That's all, folks!*
 
 ---
