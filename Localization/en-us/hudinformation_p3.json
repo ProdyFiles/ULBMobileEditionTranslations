@@ -1,9 +1,9 @@
 {
 	"act_commands_p3": [
-		"* Check",
+		"* Check"
 		],
 	"act_flavor_1_p3": [
-		"{voice=Evil Flowey}[color=red]* You already know who he is.\n* Just complete your mission.",
+		"{voice=Evil Flowey}[color=red]* You already know who he is.\n* Just complete your mission."
 		],
 	"miss_p3": "NO EFFECT"
 }
