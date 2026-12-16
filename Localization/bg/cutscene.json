@@ -1,1 +1,61 @@
-{}
+{
+    "phase1dot5_part_1": [
+        "...",
+        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}я виж ти.",
+        "{call=Enemy:head_anim:why}по погледа ти мога да разбера,\nче това не ти е много\nпознато.",
+        "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}все пак ме уцели."
+    ],
+    "phase1dot5_part_2": [
+        "как може ти, от всички\n‘неща‚‘ разбереш това?",
+        "искаш ли да знаеш защо просто\nсе отказах?",
+        "{call=Enemy:head_anim:why}защо почна да ме ‘мързи‘?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}*въздишка*",
+        "{call=Enemy:head_anim:EyesClosed Bleed}просто няма смисъл, няма значение какво става,\nмечтите умират и всичко започва\nобратно от нулата.",
+        "чудовищата като нас сякаш\nсъществуват само за да се подчиняват\nна волята ти, все едно\nси някакъв бог.",
+        "те са тук или да \nбъдат странични герои\nна твоето толкова \nпрекрасно приключение...",
+        "{call=Cutscene:spritecheck:1}{call=Enemy:head_anim:why}или да\nумрат."
+    ],
+    "phase1dot5_part_3": [
+        "{call=Enemy:head_anim:why}не ти ли влиза \nпод кожата?",
+        "нашата мъка за твое\nудоволствие?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}бог.",
+        "някога въобще ще има ли\nдобър край?",
+        "{call=Enemy:head_anim:EyesClosed Bleed}...",
+        "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}?!"
+    ],
+    "phase1dot5_part_4": [
+        "{call=Cutscene:destroyhp}{call=Enemy:head_anim:getting started wink}хихихаха.",
+        "{call=Cutscene:johnturnonthemusic}{call=Cutscene:hidesans}{call=Enemy:head_anim:getting started}{call=Enemy:legs_anim:Normal}изглежда, че имам още един шанс?",
+        "вече няма смисъл да се отказвам.",
+        "{call=Enemy:body_anim:2}{call=Cutscene:showsans}и не мога да пропилея\nтози последен шанс който ми беше\nдаден.",
+        "няма значение какво ми коства...",
+        "ще те накарам да си платиш.",
+        "ще докажа, че убиването ти\nне е невъзможно.",
+        "{call=Cutscene:showmeyourgradi}и ще те накарам да усетиш това\nкоето ние усетихме.",
+        "приготви се, братле...",
+        "{call=Enemy:eyesglow}{call=Enemy:head_anim:MAD LAD}защото ще ядеш бой\nкато никой друг."
+    ],
+    "phase2dot5_part_1": [
+        "с кой се шегувам?",
+        "даже когато се опитах,\nне можех да те бия..",
+        "защото си толкова решителен\nда продължиш..",
+        "и няма да спреш докато\nне постигнеш твоята ‘цел‘."
+    ],
+    "phase2dot5_part_2": [
+        "нямам никаква надежа вече.",
+        "не мога да продължа...",
+        "не успях да те спра отново.",
+        "съжелявам, към всички, предполагам, че все още съм просто един\nмързелив скелет, не можах да ги спра."
+    ],
+    "phase3_part_1": [
+        "Можеш ли да си го представиш?",
+        "Свят, в който всичко е в\nмир.",
+        "Свят, в който никой не трябва да \nумира."
+    ],
+    "phase3_part_2": [
+        "Перфектен свят като този, може да \nсъществува..."
+    ],
+    "phase3_part_3": [
+        "Без ТЕБ."
+    ]
+}
