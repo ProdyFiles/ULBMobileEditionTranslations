@@ -178,8 +178,8 @@
         "{call=../..:head_anim:EyesClosed_P2}huh.",
         "{call=../..:head_anim:Wink_P2}{call=../..:torso_anim:Shrug_P2}welp, i warned\nyou.",
         "{call=../..:head_anim:ANGRY EyesClosed_P2}{call=../..:torso_anim:Normal_P2}i'm not holding\nback anymore.",
-        "{call=../..:head_anim:AngrySerious_P2}and i swear to\ngod if there even\nis one...",
-        "{call=../..:head_anim:ANGRY EyesClosed_P2}this will be like\nhell for you.",
+        "{call=../..:head_anim:AngrySerious_P2}and i swear to\ngod, if hell is\neven real...",
+        "{call=../..:head_anim:ANGRY EyesClosed_P2}this will be like\nit.",
         "{call=../..:head_anim:Serious_P2}{font=GulimChe}{cancel_skip=off}{sound=off}EXACTLY\nAS\nYOU\nORDERED."
     ],
     "monster_string_phase3_0": [
