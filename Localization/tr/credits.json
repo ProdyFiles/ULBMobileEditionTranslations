@@ -1,8 +1,13 @@
 {
     "credits_text": [
-        "Teşekkür Ederim!",
-        "Sen ve diğerlerinin\nBu projeyi destediği için.",
-        null,
-        "Ve şimdi sırada..."
+        "Teşekkür Ederiz!",
+        "Bu projeye verdiğiniz tüm destek için,\nsizler ve diğer tüm herkes için teşekkür ederim.",
+        "Desteğiniz olmasaydı\noyunun bu portu \ntamamlanamazdı.",
+        "Ve şimdi sırada...",
+        "Kapanış jeneriği başlasın!"
+    ],
+    "the_end": "SON",
+    "game_name": [
+        "MOBİL VERSİYON"
     ]
 }
