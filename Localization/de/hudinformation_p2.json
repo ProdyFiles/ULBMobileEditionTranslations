@@ -1,1 +1,15 @@
-{}
+{
+    "act_commands_p2": [
+        "* Checken",
+        "* Beleidigen"
+    ],
+    "act_flavor_1_p2": [
+        "* SANS 1 ATK 10 DEF\n* Immernoch der einfachste Gegner.\n* ...",
+        "* Er ist deutlich ernster als davor."
+    ],
+    "act_flavor_2_p2": [
+        "* Du Erzählst Sans das er nix\n{offset_x=32}gegen dich ist.",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Wink_P2}* Er fängt an zu lachen.\n* dennoch ignoriert er dich schon wieder."
+    ],
+    "miss_p2": "BLOCKIERT"
+}
