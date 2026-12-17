@@ -1,1 +1,15 @@
-{}
+{
+    "act_commands_p1": [
+        "* Checken",
+        "* Spotten"
+    ],
+    "act_flavor_1_p1": [
+        "* SANS 1 ATK 1 DEF\n* Der einfachste Gegner.\n* Du weißt das schon.",
+        "* Doch er ist nicht mehr am\n{offset_x=32}Witze machen."
+    ],
+    "act_flavor_2_p1": [
+        "* Du erzählst Sans das er schon einmal\n{offset_x=32}versagt hat dich zu stoppen.",
+        "* Es interessiert ihn nicht."
+    ],
+    "miss_p1": "VERFEHLT"
+}
