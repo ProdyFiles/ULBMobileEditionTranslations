@@ -1,1 +1,15 @@
-{}
+{
+    "game_over_elements": [
+        "SPIEL",
+        "VORBEI"
+    ],
+    "game_over_text": [
+        "Sehr interessant...",
+        "Hast du noch nicht aufgegeben?",
+        "Nun, lass mall sehen ob du\ndich änderst."
+    ],
+    "game_over_options": [
+        "Neustart",
+        "Menu"
+    ]
+}
