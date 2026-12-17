@@ -1,1 +1,15 @@
-{}
+{
+    "phase1dot5_part_1": [
+        "...",
+        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}你應該看看你自己的樣子。",
+        "{call=Enemy:head_anim:why}看你的眼神，\n這對你來說應該挺新鮮的吧。\ntoo familiar.",
+        "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}你還是成功了。"
+    ],
+    "phase1dot5_part_2": [
+        "你這種人，怎麼\n可能理解？",
+        "知道我為什麼\n放棄嗎？",
+        "{call=Enemy:head_anim:why}為什麼我會變得“懶惰”？",
+        "{call=Enemy:head_anim:Saddo3 Bleed}*呼*",
+        "{call=Enemy:head_anim:EyesClosed Bleed}因為沒有意義。不論\n如何，希望跟\n夢想都會消逝\n然後歸零。"
+    ]
+}
