@@ -154,12 +154,42 @@
     "monster_string_phase2_5": [
         "{call=../..:sweat_anim:0}{call=../..:head_anim:EyesClosed_P2}ако бях на твое място,\nвече щях да съм спрял.",
         "{call=../..:head_anim:Wink_P2}и щях да си\nпочина малко...",
-        "{call=../..:head_anim:Angry Eyesclosed_P2}и даже да\nда направя нови\nприятелства?"
+        "{call=../..:head_anim:Angry Eyesclosed_P2}и даже щях\nда направя нови\nприятелства."
     ],
     "monster_string_phase2_6": [
         "{call=../..:head_anim:EyesClosed_P2}но естествено,\nето те и тебе.",
         "{call=../..:head_anim:Angry Eyesclosed_P2}решителен\nда продължиш напред.\nда продължиш да рестартираш.",
         "{call=../..:head_anim:Serious_P2}{call=../..:torso_anim:Shrug_P2}на кой му харесва\nда убива и да\nбъде убиван толкова МНОГО\nпъти.",
         "{call=../..:head_anim:EyesClosed_P2}{call=../..:torso_anim:Normal_P2}...\nоткачалка."
+    ],
+    "monster_string_phase2_7": [
+        "{call=../..:head_anim:EyesClosed_P2}Ако някога беше помислил\nза по-зелен път...",
+        "{call=../..:head_anim:EyesClosed_P2}сигурно щеше\nда ме чуеш да\nказвам...",
+        "{call=../..:head_anim:Serious_P2}‘ще те\nубия точно там\nкъдето си застанал.‘",
+        "{call=../..:head_anim:Wink_P2}еми, то ще\nсе случи рано или\nкъсно и без това."
+    ],
+    "monster_string_phase2_8": [
+        "{call=../..:head_anim:AngrySerious_P2}пробвай ме,\nсмешка.",
+        "{call=../..:head_anim:Serious_P2}просто нямаш\nТЪРПЕНИЕ да ми видиш\n‘специалната‘ атака,",
+        "{call=../..:head_anim:EyesClosed_P2}ще е супер\nако рестартираш...",
+        "{call=../..:head_anim:AngrySerious_P2}защото не \nсе базикам повече."
+    ],
+    "monster_string_phase2_9": [
+        "{call=../..:head_anim:EyesClosed_P2}сериозно?",
+        "{call=../..:head_anim:Wink_P2}{call=../..:torso_anim:Shrug_P2}еми, предопредих\nте.",
+        "{call=../..:head_anim:ANGRY EyesClosed_P2}{call=../..:torso_anim:Normal_P2}Няма да се сдържвам повече.",
+        "{call=../..:head_anim:AngrySerious_P2}и се заклевам,\nако адът е истински...",
+        "{call=../..:head_anim:ANGRY EyesClosed_P2}сега ще го усетиш.",
+        "{call=../..:head_anim:Serious_P2}{font=GulimChe}{cancel_skip=off}{sound=off}ТОЧНО\nКАКТО\nПОЖЕЛА."
+    ],
+    "monster_string_phase3_0": [
+        "{call=../..:head_anim:???_P3}...",
+        "{font=GulimChe}{call=/root/engine:enigma_intro}{voice=gast3}{call=../..:head_anim:EyesClosed Bleed}Най-накрая.",
+        "{font=GulimChe}{voice=gast3}{call=../..:head_anim:Serious_P3}Най-накрая се свързах\nоще веднъж.",
+        "{font=GulimChe}{voice=gast3}Толкова много време\nе минало от както се чуствах\nтолкова... жив.",
+        "{font=GulimChe}{voice=gast3}Толкова дълго\nчакам да се запознаем.",
+        "{font=GulimChe}{voice=gast3}...Аномалио.",
+        "{font=GulimChe}{voice=gast3}Само за този\nедин шанс да те \nсрещна.",
+        "{font=GulimChe}{voice=gast3}Врене е твойте\n‘игрички‘ да спрат..."
     ]
 }
