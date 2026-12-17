@@ -1,1 +1,61 @@
-{}
+{
+    "phase1dot5_part_1": [
+        "...",
+        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}schau dir das mall an.",
+        "{call=Enemy:head_anim:why}ich kann an deiner Reaktion\nin den Augen sagen das dies nicht\nzu bekannt ist",
+        "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}dennoch hast du mich."
+    ],
+    "phase1dot5_part_2": [
+        "wie könntest du, von allen\n\"Sachen\" das verstehen?",
+        "willst du wissen warum ich\neinfach aufgegeben hab?",
+        "{call=Enemy:head_anim:why}warum ich zu \"faul\" wurde?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}*schnauf*",
+        "{call=Enemy:head_anim:EyesClosed Bleed}es gibt einfach keinen Grund.\negal was, Hoffnungen und träume werden immer zerbrechen\nund werden wieder bei null enden.",
+        "Monster wie wir scheinen\nnur dazu da zu sein,\nsich deinem Willen zu beugen\nals wärst du eine Art Gott.",
+        "Sie sind entweder dazu da,\nals Nebenfiguren auf\ndeiner ach so großartigen\nReise zu fungieren...",
+        "{call=Cutscene:spritecheck:1}{call=Enemy:head_anim:why}oder die sind nur da\num zu sterben."
+    ],
+    "phase1dot5_part_3": [
+        "{call=Enemy:head_anim:why}geht das nicht irgendwie\nunter deine haut?",
+        "unser leiden für deine Vergnügen?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}Gott.",
+        "Wann wird es ein gutes ende\ngeben?",
+        "{call=Enemy:head_anim:EyesClosed Bleed}...",
+        "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}?!"
+    ],
+    "phase1dot5_part_4": [
+        "{call=Cutscene:destroyhp}{call=Enemy:head_anim:getting started wink}heh.",
+        "{call=Cutscene:johnturnonthemusic}{call=Cutscene:hidesans}{call=Enemy:head_anim:getting started}{call=Enemy:legs_anim:Normal}glaub ich habe noch eine\nChance für dich, huh?",
+        "An diesem Punkt gäbe es\nkeinen Grund, aufzugeben.",
+        "{call=Enemy:body_anim:2}{call=Cutscene:showsans}Und ich darf diese letzte\nChance, die mir gegeben wurde, nicht vermasseln.",
+        "egal was es braucht...",
+        "Ich werde dich zur Rechenschaft ziehen.",
+        "ich zeige es das dich zu töten,\nnicht unmöglich ist.",
+        "{call=Cutscene:showmeyourgradi}und ich werde die leiden lassen,\nwas wir gefühlt haben.",
+        "so, werde bereit, kiddo...",
+        "{call=Enemy:eyesglow}{call=Enemy:head_anim:MAD LAD}Denn du wirst gleich\ndeutlich härter in die Pfanne gehauen\nals zuvor."
+    ],
+    "phase2dot5_part_1": [
+        "wem verarsche ich hier?",
+        "auch als ich es besser versucht hab,\nhabe ich Trozdem nicht gewonnen.",
+        "weil du so entschlossen bist,\nvoranzugehen...",
+        "und du wirst nicht aufgeben\nbis du dein \"Ziel\" erreicht hast."
+    ],
+    "phase2dot5_part_2": [
+        "ich habe an Hoffnung jetzt aufgeben.",
+        "ich kann nicht weiter gehen...",
+        "ich habe wieder versagt,\ndich zu stoppen, kid.",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}Es tut mir leid alle, glaub ich bin\nimmernoch der Faule Skelett."
+    ],
+    "phase3_part_1": [
+        "kannst du es dir vorstellen?",
+        "eine Welt, in welcher alles in\nFrieden ist.",
+        "Eine Welt, in der niemand\nSterben muss."
+    ],
+    "phase3_part_2": [
+        "Eine perfekte Welt wie diese\nkann existieren..."
+    ],
+    "phase3_part_3": [
+        "Ohne dich."
+    ]
+}
