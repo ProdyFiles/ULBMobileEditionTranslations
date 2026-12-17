@@ -1,1 +1,15 @@
-{}
+{
+    "act_commands_p2": [
+        "* Погледни",
+        "* Обиди"
+    ],
+    "act_flavor_1_p2": [
+        "* SANS 1 ATK 10 DEF\n* Нема по слаб от него баце.\n* ...",
+        "* Станал е по-сериозен от преди."
+    ],
+    "act_flavor_2_p2": [
+        "* Казваш на Sans, че е нищо\n{offset_x=32}срещу теб.",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Wink_P2}* Започна да се смее.\n* Прави се, че не му пука."
+    ],
+    "miss_p2": "БЛОК"
+}
