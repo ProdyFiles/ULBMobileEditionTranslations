@@ -1,1 +1,9 @@
-{}
+{
+    "act_commands_p3": [
+        "* Checken"
+    ],
+    "act_flavor_1_p3": [
+        "{voice=Evil Flowey}[color=red]* Du weißt schon wer er ist.\n* Beende einfach den Job."
+    ],
+    "miss_p3": "KEIN EFFECT"
+}
