@@ -1,1 +1,15 @@
-{}
+{
+    "game_over_elements": [
+        "GAME",
+        "OVER"
+    ],
+    "game_over_text": [
+        "非常有趣...",
+        "還沒放棄嗎？",
+        "行，那就來看看你會不會\n改變。"
+    ],
+    "game_over_options": [
+        "重置",
+        "選單"
+    ]
+}
