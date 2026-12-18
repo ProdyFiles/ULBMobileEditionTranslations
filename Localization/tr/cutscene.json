@@ -6,8 +6,8 @@
         "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}hala bana sahipsin."
     ],
     "phase1dot5_part_2": [
-        "senin gibi bir 'şey'\n bunu nasıl anlayabilir?",
-        "neden vazgeçtiğimi\nbilmek istermisin?",
+        "senin gibi bir 'şey'\nbunu nasıl anlayabilir?",
+        "neden vazgeçtiğimi\nbilmek ister misin?",
         "{call=Enemy:head_anim:why}neden mi \"tembelleştim\"?",
         "{call=Enemy:head_anim:Saddo3 Bleed}*püff*",
         "{call=Enemy:head_anim:EyesClosed Bleed}artık hiçbir anlamı yok.\nne olursa olsun, umutlar ve\nhayaller her zaman paramparça\nolup sıfıra dönecek.",
@@ -36,6 +36,26 @@
         "{call=Enemy:eyesglow}{call=Enemy:head_anim:MAD LAD}çünkü az öncekinden\nçok daha büyük\npotalanacaksın."
     ],
     "phase2dot5_part_1": [
-        "kimi kandırıyorum ki?"
+        "kimi kandırıyorum ki?",
+        "daha çok çabalasam bile,\nseni hâlâ yenemedim.",
+        "çünkü ilerlemeye o kadar\nkararlısın ki. . .",
+        "Ve hedefine ulaşana dek\nDurmucaksın."
+    ],
+    "phase2dot5_part_2": [
+        "Artık umudumu kaybettim.",
+        "Daha da ileri gidemem. . .",
+        "Seni yine durdurmaya başaramadım,\nÇocuk.",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}Herkese özür dilerim, sonuçta\nSanırım ben hala o tembel iskeletmişim."
+    ],
+    "phase3_part_1": [
+        "Hayal edebiliyor musun?",
+        "Her şeyin huzur içinde\nolduğu bir dünya.",
+        "Kimsenin ölmek zorunda\nkalmadığı bir dünya."
+    ],
+    "phase3_part_2": [
+        "Böylesine mükemmel bir dünya\nvar olabilir. . ."
+    ],
+    "phase3_part_3": [
+        "Senin olmadığın."
     ]
 }
