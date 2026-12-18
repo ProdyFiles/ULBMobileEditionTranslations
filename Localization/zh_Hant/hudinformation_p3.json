@@ -1,1 +1,9 @@
-{}
+{
+    "act_commands_p3": [
+        "* 查看"
+    ],
+    "act_flavor_1_p3": [
+        "{voice=Evil Flowey}[color=red]* 你已經知道他是誰了。\n* 完成你的任務。"
+    ],
+    "miss_p3": "NO EFFECT"
+}
