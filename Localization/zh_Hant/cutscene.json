@@ -10,6 +10,52 @@
         "知道我為什麼\n放棄嗎？",
         "{call=Enemy:head_anim:why}為什麼我會變得“懶惰”？",
         "{call=Enemy:head_anim:Saddo3 Bleed}*呼*",
-        "{call=Enemy:head_anim:EyesClosed Bleed}因為沒有意義。不論\n如何，希望跟\n夢想都會消逝\n然後歸零。"
+        "{call=Enemy:head_anim:EyesClosed Bleed}因為沒有意義。不論\n如何，希望跟\n夢想都會消逝\n然後歸零。",
+        "我們這樣的怪物似乎\n只是為了任你隨\n意玩弄而存在\n搞得像你是某種神一樣。",
+        "他們的存在要麼是扮演\n你那“偉大”旅途\n中無關緊要的\n配角...",
+        "{call=Cutscene:spritecheck:1}{call=Enemy:head_anim:why}要麼只是為了被你殺死\n而存在。"
+    ],
+    "phase1dot5_part_3": [
+        "{call=Enemy:head_anim:why}你都不會感到哪怕只有\n一絲的良心不安嗎？",
+        "我們的痛苦，只為了滿足你的\n慾望？",
+        "{call=Enemy:head_anim:Saddo3 Bleed}天啊。",
+        "到底什麼時候才會有\n好結局？",
+        "{call=Enemy:head_anim:EyesClosed Bleed}...",
+        "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}？！"
+    ],
+    "phase1dot5_part_4": [
+        "{call=Cutscene:destroyhp}{call=Enemy:head_anim:getting started wink}呵.",
+        "{call=Cutscene:johnturnonthemusic}{call=Cutscene:hidesans}{call=Enemy:head_anim:getting started}{call=Enemy:legs_anim:Normal}看來我還能繼續跟你耗。",
+        "既然如此，我沒有\n放棄的理由。",
+        "{call=Enemy:body_anim:2}{call=Cutscene:showsans}我可不能把這最後的機會\n給搞砸了。",
+        "不論代價是什麼...",
+        "我會制裁你。",
+        "我會證明 殺死你\n並非不可能。",
+        "{call=Cutscene:showmeyourgradi}我會讓你體驗我們\n經歷過的痛苦。",
+        "所以，準備好，孩子",
+        "{call=Enemy:eyesglow}{call=Enemy:head_anim:MAD LAD}因為你即將被灌爆，比過往任何一次都重。"
+    ],
+    "phase2dot5_part_1": [
+        "我在開什麼玩笑？",
+        "就算我盡了全力\n我還是無法擊敗你。",
+        "因為你那不斷向前\n的決心...",
+        "在達到你的“目標”前\n你不會停下。"
+    ],
+    "phase2dot5_part_2": [
+        "我已經放棄希望了。",
+        "我無法再繼續了...",
+        "我又再次沒能阻止你，\n孩子。",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}抱歉了 大家，我依舊只是\n那個懶散的骷髏。"
+    ],
+    "phase3_part_1": [
+        "你有想過嗎？",
+        "一個萬物和平\n的世界。",
+        "一個沒有任何人需要\n死的世界"
+    ],
+    "phase3_part_2": [
+        "像那樣的世界能存在..."
+    ],
+    "phase3_part_3": [
+        "只要沒有你。"
     ]
 }
