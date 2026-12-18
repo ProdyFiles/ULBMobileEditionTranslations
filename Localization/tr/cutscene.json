@@ -1,9 +1,31 @@
 {
     "phase1dot5_part_1": [
-        "..."
+        "...",
+        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}Şuna bir baksana.",
+        "{call=Enemy:head_anim:why}gözlerindeki o bakıştan\nbunun sana pek tanıdık gelmediğini\nsöyleyebilirim.",
+        "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}hala bana sahipsin."
     ],
     "phase1dot5_part_2": [
+        "senin gibi bir 'şey'\n bunu nasıl anlayabilir?",
+        "neden vazgeçtiğimi\nbilmek istermisin?",
+        "{call=Enemy:head_anim:why}neden mi \"tembelleştim\"?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}*püff*",
+        "{call=Enemy:head_anim:EyesClosed Bleed}Artık hiçbir anlamı yok. Ne\nolursa olsun, umutlar ve\nhayaller her zaman paramparça\nolup sıfıra dönecek.",
+        "bizim gibi canavarlar\nsen bir tür tanrıymışsın gibi\nsadece senin iradene boyun\neğmek için varız sanki.",
         null,
-        "neden vazgeçtiğimi\nbilmek istermisin?"
+        "{call=Cutscene:spritecheck:1}{call=Enemy:head_anim:why}ya da sadece\nölmek için oradalar."
+    ],
+    "phase1dot5_part_3": [
+        "{call=Enemy:head_anim:why}bu durum hiç mi\nsinirini bozmuyor?",
+        "senin zevkin için\nbizim çektiğimiz acılar?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}tanrım.",
+        "iyi bir son\nne zaman gelecek?",
+        "{call=Enemy:head_anim:EyesClosed Bleed}...",
+        "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}?!"
+    ],
+    "phase1dot5_part_4": [
+        "{call=Cutscene:destroyhp}{call=Enemy:head_anim:getting started wink}heh.",
+        "{call=Cutscene:johnturnonthemusic}{call=Cutscene:hidesans}{call=Enemy:head_anim:getting started}{call=Enemy:legs_anim:Normal}görünüşe göre sana karşı\nbir şansım daha var, ha?",
+        "bu noktadan sonra\npes etmek için hiçbir sebep yok."
     ]
 }
