@@ -2,5 +2,14 @@
     "game_over_elements": [
         "OYUN",
         "BİTTİ"
+    ],
+    "game_over_text": [
+        "Çok ilginç. . .",
+        "Henüz pes etmedin mi?",
+        "Hadi bakalım\ndeğişecek misin."
+    ],
+    "game_over_options": [
+        "Sıfırla",
+        "Menü"
     ]
 }
