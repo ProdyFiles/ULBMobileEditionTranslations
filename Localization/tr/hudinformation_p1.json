@@ -1,5 +1,10 @@
 {
     "act_commands_p1": [
-        "* Kontrol et"
+        "* Kontrol et",
+        "* Alay et"
+    ],
+    "act_flavor_1_p1": [
+        "* SANS 1 SALD 1 SAV\n* En kolay düşman.\n* Zaten bunu biliyorsun.",
+        "* Ancak artık pek\n{offset_x=32}şaka yapmıyor."
     ]
 }
