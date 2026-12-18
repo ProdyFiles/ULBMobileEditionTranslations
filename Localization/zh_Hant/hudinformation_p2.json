@@ -1,1 +1,15 @@
-{}
+{
+    "act_commands_p2": [
+        "* 查看",
+        "* 辱罵"
+    ],
+    "act_flavor_1_p2": [
+        "* 杉斯 1 攻擊 1 防禦\n* 仍舊是最簡單的敵人。\n* ...",
+        "* 他比以往任何時候\n{offset_x=32}都認真。"
+    ],
+    "act_flavor_2_p2": [
+        "* 你告訴杉斯他做的一切都是\n{offset_x=32}徒勞的。",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Wink_P2}* 他開始笑。\n* 無視了你。"
+    ],
+    "miss_p2": "BLOCK"
+}
