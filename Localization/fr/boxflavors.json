@@ -1,6 +1,6 @@
 {
     "flavor_text_p1": [
-        "* Erreur!",
+        "* Erreur !",
         "* Sans donne enfin son\n{offset_x=32}meilleur.",
         "* Continues à attaquer.",
         "* Continues à attaquer.",
@@ -8,7 +8,7 @@
         "* D'une façon quelconque, ce combat te remplit \n{offset_x=32}de nostalgie.",
         "* Continues à attaquer.",
         "* Continues à attaquer.",
-        "* Continues à attaquer.",
+        "* Sans commence à\ns'épuisé.",
         "* Les mouvements de Sans se\n{offset_x=32}fatiguent.",
         "* Les mouvements de Sans commence\n{offset_x=32}à ralentir.",
         "* Continues à attaquer.",
@@ -24,7 +24,7 @@
         "* Sans veut t'épargner."
     ],
     "flavor_text_p2": [
-        "* Erreur!",
+        "* Erreur !",
         "* Sans est vraiment sérieux maintenant.",
         "* Sans est vraiment sérieux maintenant.",
         "* Continues à attaquer.",
@@ -49,11 +49,11 @@
         "* Sans veut t'épargner."
     ],
     "flavor_text_p3": [
-        "* Erreur!",
-        "* Qu'est-ce qui vient de se passer?",
-        "* débarrasse toi de lui.",
-        "* débarrasse toi de lui.",
-        "* débarrasse toi de lui.",
+        "* Erreur !",
+        "* Qu'est-ce qui vient de se passer ?",
+        "* débarrasse toi de lui (act).",
+        "* débarrasse toi de lui (item).",
+        "* débarrasse toi de lui (mercy).",
         "* Continues à attaquer.",
         "* Continues à attaquer.",
         "* Continues à attaquer.",
