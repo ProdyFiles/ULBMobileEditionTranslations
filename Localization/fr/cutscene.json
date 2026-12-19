@@ -6,9 +6,33 @@
         "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}tu m'as quand-même touché."
     ],
     "phase1dot5_part_2": [
-        "comment toi, de toute\n\"choses\", puisse comprendre?",
-        "tu veux savoir pourquoi\nj'ai juste abandonner?",
-        "{call=Enemy:head_anim:why}pourquoi j'suis autant \"flemmard\"?",
-        "{call=Enemy:head_anim:Saddo3 Bleed}*ouf...*"
+        "comment toi, de toute\n\"choses\", puisse comprendre ?",
+        "tu veux savoir pourquoi\nj'ai tout abandonner ?",
+        "{call=Enemy:head_anim:why}pourquoi j'suis autant \"flemmard\" ?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}*ouf...*",
+        "{call=Enemy:head_anim:EyesClosed Bleed}y'a pas de but. quoi\nqu'on fasse, nos espoirs\net nos rêves seront\nbrisés et tomberont à l'eau.",
+        "les monstres comme nous\nsemblent juste être des\njouets pour satisfaire\nta curiosité morbide.",
+        "nous sommes juste des\npersonages secondaire\ndans l'histoire de ton\nmassacre sans fin...",
+        "{call=Cutscene:spritecheck:1}{call=Enemy:head_anim:why}ou juste des pions\nà tourmenter."
+    ],
+    "phase1dot5_part_3": [
+        "{call=Enemy:head_anim:why}est-ce que cette idée ne\nt'a pas fait de la peine ?",
+        "notre souffrance pour\nton propre plaisir ?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}bon sang...",
+        "à quand est-ce qu'on aura tous\nune bonne fin ?",
+        "{call=Enemy:head_anim:EyesClosed Bleed}. . .",
+        "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock} ?!"
+    ],
+    "phase1dot5_part_4": [
+        "{call=Cutscene:destroyhp}{call=Enemy:head_anim:getting started wink}heh...",
+        "{call=Cutscene:johnturnonthemusic}{call=Cutscene:hidesans}{call=Enemy:head_anim:getting started}{call=Enemy:legs_anim:Normal}on dirait qu'on m'a donné\nune nouvelle chance, hein ?",
+        "si c'est comme ça, alors\nje ne dois pas la perdre.",
+        "{call=Enemy:body_anim:2}{call=Cutscene:showsans}je ne pas foirer cette\ndernière chance que\nj'ai reçue.",
+        "quoi qu’il en coûte...",
+        "je t'amènerai à la justice.",
+        "je prouverai que t'arrêter\nn'est pas impossible.",
+        "{call=Cutscene:showmeyourgradi}et je vais te faire vivre\nce que tu nous a fait.",
+        "alors, prépare toi, gamin...",
+        "{call=Enemy:eyesglow}{call=Enemy:head_anim:MAD LAD}parce que tu va te faire\nowned bien plus fort\nqu'avant."
     ]
 }
