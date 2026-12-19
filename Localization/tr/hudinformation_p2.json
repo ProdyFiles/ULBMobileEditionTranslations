@@ -1,1 +1,15 @@
-{}
+{
+    "act_commands_p2": [
+        "* Kontrol et",
+        "* Hakaret"
+    ],
+    "act_flavor_1_p2": [
+        "* SANS 1 SALD 10 SAV\n* Hala en kolay düşman\n* . . .",
+        "* Şu an eskisinden çok daha\n{offset_x=32}ciddi."
+    ],
+    "act_flavor_2_p2": [
+        "* Sans'a senin karşında bir\n{offset_x=32}hiç olduğunu söylüyorsun.",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Wink_P2}* Gülmeye başladı.\nAma yine seni görmezden geldi."
+    ],
+    "miss_p2": "ENGEL"
+}
