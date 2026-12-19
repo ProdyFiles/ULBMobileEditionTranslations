@@ -1,1 +1,9 @@
-{}
+{
+    "act_commands_p3": [
+        "* Kontrol et"
+    ],
+    "act_flavor_1_p3": [
+        "{voice=Evil Flowey}[color=red]* Onun kim olduğunu zaten biliyorsun.\n* Sadece görevini tamamla."
+    ],
+    "miss_p3": "ETKİ YOK"
+}
