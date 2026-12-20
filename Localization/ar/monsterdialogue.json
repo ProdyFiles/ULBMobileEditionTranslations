@@ -1,1 +1,195 @@
-{}
+{
+    "monster_string_0": [
+        "إنه يوم جميل\nفي الخارج،\nكالعادة.",
+        "الطيور تغرد،\nوالزهور تتفتح...",
+        "في أيام كهذه،\nوحوش مثلي...",
+        "{call=/root/engine:_flick_first}{call=../..:head_anim:Serious}{wait=0.3}{sound=off}{font=GulimChe} لا تستطيع تحمل\nعدم الاكتراث \nبعد الآن.\n{font=Comic Sans MS}"
+    ],
+    "monster_string_1": [
+        "{call=../..:head_anim:LookLeft}{sound=on} عودة جميلة إلى الماضي...\nنوعاً ما.",
+        "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}لكن هذه مجرد البداية."
+    ],
+    "monster_string_2": [
+        "{call=../..:head_anim:EyesClosed}هه هه هه...",
+        "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug} تعلم أنني لن أقف مكتوف الأيدي\nوأتحمل الأمر،\nأليس كذلك؟",
+        "{call=../..:head_anim:Saddo1}{call=../..:torso_anim:Normal}ظننت أنك تعرف أفضل\nمن هذا."
+    ],
+    "monster_string_3": [
+        "{call=../..:head_anim:EyesClosed}كما تعلم، حتى الآن,\nلم أكن أعرف حقًا\nما كنت تفعله."
+    ],
+    "monster_string_4": [
+        "{call=../..:head_anim:EyesClosed}عادةً ما أستطيع تخمين ذلك\nمن تعابير وجهك\nفي كل مرة أراك فيها."
+    ],
+    "monster_string_5": [
+        "{call=../..:head_anim:EyesClosed}لكن الآن، الأمور\nأصبحت أكثر غرابة."
+    ],
+    "monster_string_6": [
+        "{call=../..:head_anim:LookLeft}ذلك الرجل جاء\nاليوم.",
+        "{call=../..:head_anim:EyesClosed}وأخبرني،\nحسنًا، كل ما أعرفه الآن."
+    ],
+    "monster_string_7": [
+        "{call=../..:head_anim:EyesClosed}أفعالك،\nوقيودك...",
+        "{call=../..:head_anim:Saddo1}كل هذا يُؤدي إلى شيء ما\nأتعرف؟"
+    ],
+    "monster_string_8": [
+        "{call=../..:head_anim:Saddo1}وهذا يعني, أنك لعبت أكثر بكثير\nمما كنت تظن."
+    ],
+    "monster_string_9": [
+        "{call=../..:head_anim:EyesClosed}حتى بعد أن\nحصلت على ما\nأردته...",
+        "{call=../..:head_anim:EyesClosed}الوصول إلى الملك\nومع ذلك...\nما زلتَ مستمراً.",
+        "{call=../..:head_anim:Saddo1}حتى عندما لم يكن هناك\nالكثير مما يمكن\nرؤيته."
+    ],
+    "monster_string_10": [
+        "{call=../..:sweat_anim:0}{call=/root/engine:pause_theme}{call=../..:head_anim:Normal} أوه نعم، وقبل مجيئك\nإلى هنا...",
+        "{call=../..:head_anim:Normal}علمني\nشيئًا لم يكن ضمن\nمهاراتي من قبل.",
+        "{call=../..:head_anim:LookLeft}سأجربها\nالآن.",
+        "{call=../..:head_anim:Wink}هذا سيشغلك\nلفترة."
+    ],
+    "monster_string_11": [
+        "{call=../..:head_anim:LookLeft}كان ذلك سريعًا...",
+        "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}حسنًا، لقد حان الوقت\nلرفع صعوبة اللعبة."
+    ],
+    "monster_string_12": [
+        "{call=../..:head_anim:EyesClosed}...",
+        "{call=../..:head_anim:Saddo1}لماذا تستمر في هذا؟"
+    ],
+    "monster_string_13": [
+        "{call=../..:head_anim:Saddo1}هناك الكثير من الأشياء\nكان بإمكانك\nفعلها بدلاً من ذلك.",
+        "{call=../..:head_anim:LookLeft}سأقوم حتى بإدراجها\nلأجلك."
+    ],
+    "monster_string_14": [
+        "{call=../..:head_anim:really?}ويا للعجب، لو أن حتى ذلك\nالرجل انتبه لأفعالك...",
+        "{call=../..:head_anim:EyesClosed}هذا يعني، أنك تجاوزت\nالحد هذه المرة."
+    ],
+    "monster_string_15": [
+        "{call=../..:head_anim:Serious}وهذا سبب آخر لأنك\nيجب أن تتوقف الآن."
+    ],
+    "monster_string_16": [
+        "’{call=../..:head_anim:EyesClosed}انا أحذرك ايها الطفل.",
+        "{call=../..:head_anim:EyesClosed}إذا لم تتوقف بعد\nهذا الهجوم...",
+        "’{call=../..:head_anim:LookLeft}سأضطر إلى اللجوء\nإلى بعض الإجراءات\nالجذرية الحقيقية.",
+        "{call=../..:head_anim:Serious}وأنا جاد في كلامي."
+    ],
+    "monster_string_17": [
+        "’{call=../..:head_anim:really?}لا فائدة، هاه؟",
+        "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}حسنًا، لقد حاولت.",
+        "{call=../..:head_anim:EyesClosed}{call=../..:torso_anim:Normal}أتمنى أن تكون قد\nاستقريت على هذا...",
+        "{call=../..:head_anim:Serious} لأنك حصلت على\nتذكرة إلى قطار الألم."
+    ],
+    "monster_string_18": [
+        "{call=../..:head_anim:Saddo1}لم يكن أي من هذا ضرورياً\nأتعلم ذلك؟",
+        "{call=../..:head_anim:EyesClosed}لم أكن أرغب في فعل هذا،\nلكنك أجبرتني على ذلك.",
+        "{call=../..:head_anim:Saddo2}هل هذا ما كنت تريده حقاً؟"
+    ],
+    "monster_string_19": [
+        "{call=../..:head_anim:Saddo1}\"شيء\nمختلف\"؟",
+        "{call=../..:head_anim:EyesClosed}هذه ليست مفاجأة\nسارة.",
+        "{call=../..:head_anim:EyesClosed}هذا تحذير.",
+        "{call=../..:head_anim:EyesClosed}إذا لم تتوقف\nالآن..",
+        "{call=../..:head_anim:Serious}قريباً ستزداد الأمور\nسوءًا."
+    ],
+    "monster_string_20": [
+        "{call=../..:head_anim:Saddo1}الآن\nكان بإمكاننا الاستمتاع\nببعض النقانق الساخنة\nوالفطيرة.",
+        "{call=../..:head_anim:LookLeft}ربما حتى بعض\nالنكات سيئة. لدي\nالكثير منها.",
+        "{call=../..:head_anim:Saddo1}كان ذلك سيكون\nرائعاً، هاه؟",
+        "{call=../..:head_anim:Saddo3}ولكن... تلك الفرصة\nقد ولت منذ زمن طويل.",
+        "{call=../..:head_anim:Funny} على أي حال، لقد وصلتَ إلى مرحلةٍ مهمةٍ هنا.\nأليس كذلك؟",
+        "{call=../..:head_anim:EyesClosed}لسوء حظك،\nهذا لن يكون\nممتعاً على الإطلاق.",
+        "{call=../..:head_anim:Wink}ولا تتوقع\nأن يكون هذا »هجومي الخاص«.",
+        "{call=../..:head_anim:Serious} لن تكرر هذه الحيلة معي\nمرة أخرى.",
+        "{call=../..:head_anim:EyesClosed}{call=../..:torso_anim:Shrug}حسنًا، ها نحن ذا."
+    ],
+    "monster_string_21": [
+        "{call=/root/engine:pause_theme}{call=../..:head_anim:EyesClosed}{call=../..:body_anim:2}ايها الطفل...",
+        "{call=../..:head_anim:Sweat Saddo1}أتمانع في أخذ استراحة\nلفترة؟",
+        "{call=../..:head_anim:Sweat Saddo1} بالتأكيد أحتاج إلى واحدة\nالآن.",
+        "{call=../..:head_anim:Sweat Saddo1}هف......",
+        "{call=/root/engine:spare_theme}{call=../..:head_anim:EyesClosed}...",
+        "{call=../..:head_anim:EyesClosed}انظر، ايها الطفل.",
+        "{call=../..:head_anim:Saddo3}هذا لن يُجدي نفعاً...\nكلانا يعلم ذلك.",
+        "{call=../..:head_anim:Saddo3}والرجل الذي\nيراقبنا الآن...",
+        "{call=../..:head_anim:Saddo3}ربما سيوافق على ذلك.",
+        "{call=../..:head_anim:Sweat Saddo1}سأسألك للمرة الأخيرة.",
+        "{call=../..:head_anim:EyesClosed}لماذا تفعل هذا؟",
+        "{call=../..:head_anim:Sweat Saddo1}هل السبب أنك\nغير سعيد؟",
+        "{call=../..:head_anim:Sweat Saddo1} هل السبب رغبة\nمعينة في السلطة؟",
+        "{call=../..:head_anim:Saddo3} أم أن هذا نوع من\nالمزاح الداخلي\nالذي لا أفهمه؟",
+        "{call=../..:head_anim:Saddo3}على أي حال،\nيجب عليك التوقف حقًا.",
+        "{call=../..:head_anim:EyesClosed}جميع الوحوش،\nحتى أولئك الذين\nحاولوا حمايتك...",
+        "{call=../..:head_anim:Sweat Saddo1} ماتوا بسببك، بدون\nأي سبب وجيه\nعلى الإطلاق.",
+        "{call=../..:head_anim:Sweat Saddo1}...",
+        "{call=../..:head_anim:EyesClosed}...",
+        "{call=../..:head_anim:Saddo3}هذا سيبدو سخيفاً...",
+        "{call=../..:head_anim:Saddo3}انظر، ربما لم نتمكن بعد من\nفهم بعضنا البعض.",
+        "{call=../..:head_anim:Sweat Saddo1}ربما كل ما تحتاجه حقًا\nهو\nقليل من القبول.",
+        "{call=../..:head_anim:Sweat Saddo1}لذا، سأساعدك\nهذه المرة.",
+        "{call=../..:head_anim:Normal} لكنك ستكون الشخص الذي\nسيتخذ الخطوة الأولى\nحسنًا؟",
+        "{call=../..:head_anim:Wink}هيا ايها الطفل.\nأنا أؤمن بك."
+    ],
+    "monster_string_22": [
+        ".  .  ."
+    ],
+    "monster_string_phase2_0": [
+        "{call=../..:head_anim:EyesClosed_P2}ههه.",
+        "{call=../..:head_anim:Wink_P2}{call=../..:torso_anim:Shrug_P2}لا أعتقد أنني سأموت\nبهذه السهولة.",
+        "{call=../..:head_anim:Serious_P2}{call=../..:torso_anim:Normal_P2}سأتأكد من موتك\nبأي ثمن."
+    ],
+    "monster_string_phase2_1": [
+        "{call=../..:head_anim:EyesClosed_P2}تعلم أن كلما زاد قتالك،\nزاد رفضي...",
+        "{call=../..:head_anim:EyesClosed_P2}كلما زادت مراوغتك،\nازدادت الهجمات قوة.",
+        "{call=../..:head_anim:Wink_P2}ضع ذلك في اعتبارك."
+    ],
+    "monster_string_phase2_2": [
+        "{call=../..:head_anim:EyesClosed_P2}ما زلت لا أفهم...",
+        "{call=../..:head_anim:heh._P2}ما مشكلتك؟"
+    ],
+    "monster_string_phase2_3": [
+        "{call=../..:head_anim:EyesClosed_P2}انت تستمر في القتال\nمرارًا وتكرارًا...",
+        "{call=../..:head_anim:ANGRY EyesClosed_P2}لكن ما الفائدة؟"
+    ],
+    "monster_string_phase2_4": [
+        "{call=../..:head_anim:heh._P2}ألا تشعر بالملل من\nهذا الهراء؟",
+        "{call=../..:head_anim:Serious_P2}ولو حتي قليلاً...؟"
+    ],
+    "monster_string_phase2_5": [
+        "{call=../..:sweat_anim:0}{call=../..:head_anim:EyesClosed_P2}لو كنت مكانك،\nلتوقفت ببساطة.",
+        "{call=../..:head_anim:Wink_P2}استرخى،\nوأخذ استراحة...",
+        "{call=../..:head_anim:Angry Eyesclosed_P2}وربما حتى كوّنت\nبعض الأصدقاء الجدد؟"
+    ],
+    "monster_string_phase2_6": [
+        "{call=../..:head_anim:EyesClosed_P2}ولكن بالطبع،\nها أنت ذا.",
+        "{call=../..:head_anim:Angry Eyesclosed_P2}عازم على الاستمرار\nوالاستمرار في الإعادة.",
+        "’{call=../..:head_anim:Serious_P2}{call=../..:torso_anim:Shrug_P2}طفل يحب القتل وحتى\nأن يُقتل مرات عديدة.",
+        "{call=../..:head_anim:EyesClosed_P2}{call=../..:torso_anim:Normal_P2}...\nيا لك من غريب."
+    ],
+    "monster_string_phase2_7": [
+        "{call=../..:head_anim:EyesClosed_P2}لو كنت قد فكرت\nيوماً في مسارٍ\nأكثر اخضرارًا...",
+        "{call=../..:head_anim:EyesClosed_P2}ربما\nكنت ستسمعني أقول...",
+        "{call=../..:head_anim:Serious_P2}\"ستكون ميتًا حيث\nأنت تقف.\"",
+        "{call=../..:head_anim:Wink_P2} طبعاً، هذا أمر لا مفر منه\nإذا لم تقم بإعادة\nقريبًا."
+    ],
+    "monster_string_phase2_8": [
+        "{call=../..:head_anim:AngrySerious_P2}هيا،\nاستمر بالتقدم.",
+        "{call=../..:head_anim:Serious_P2}أنت فقط\n»تموت شوقاً« لرؤية\nهجومي الأخير.",
+        "{call=../..:head_anim:EyesClosed_P2}سيكون من الرائع\nلو قمت بإعادة...",
+        "{call=../..:head_anim:AngrySerious_P2}لأنني لن ألهو هذه\nالمرة."
+    ],
+    "monster_string_phase2_9": [
+        "{call=../..:head_anim:EyesClosed_P2}هاه.",
+        "{call=../..:head_anim:Wink_P2}{call=../..:torso_anim:Shrug_P2}حسنًا، لقد حذرتك.",
+        "{call=../..:head_anim:ANGRY EyesClosed_P2}{call=../..:torso_anim:Normal_P2}لن أكتم غضبي\nبعد الآن.",
+        "{call=../..:head_anim:AngrySerious_P2وأقسم بالله،\nإن كان الجحيم\nحقيقيًا...",
+        "{call=../..:head_anim:ANGRY EyesClosed_P2}سيكون هذا مثله.",
+        "{call=../..:head_anim:Serious_P2}{font=GulimChe}{cancel_skip=off}{sound=off} تمامًا\nكما\nطلبت..."
+    ],
+    "monster_string_phase3_0": [
+        "{call=../..:head_anim:???_P3}...",
+        "{font=GulimChe}{call=/root/engine:enigma_intro}{voice=gast3}{call=../..:head_anim:EyesClosed Bleed}أخيرًا.",
+        "{font=GulimChe}{voice=gast3}{call=../..:head_anim:Serious_P3}أخيرًا، تم الاتصال بي\nمرة أخرى.",
+        "{font=GulimChe}{voice=gast3}لقد مر وقت طويل\nمنذ أن شعرتُ بهذا الشعور...\nبالحيوية.",
+        "{font=GulimChe}{voice=gast3}لقد انتظرتُ طويلاً لألتقي\nبك...",
+        "{font=GulimChe}{voice=gast3}...ايها شاذ",
+        "{font=GulimChe}{voice=gast3}فقط من أجل هذه\nالفرصة الوحيدة\nلأواجهك أخيرًا.",
+        "{font=GulimChe}{voice=gast3}حان وقت انتهاء »لعبتك«..."
+    ]
+}
