@@ -72,7 +72,7 @@
     ],
     "surface": [
         "* ...",
-        "* ...",
+        "* »تنهد«",
         "{voice=Flowey}* لا يبدو أنك راضٍ\n{offset_x=40}تمامًا\n{offset_x=40}عن إنجازاتك",
         "{voice=Flowey}* ظننت أن الوصول إلى\n{offset_x=40}السطح هو هدفك\n{offset_x=40}الأساسي.",
         "{voice=Flowey}* هل حدث شيء ما\n{offset_x=40}لهدفك؟",
