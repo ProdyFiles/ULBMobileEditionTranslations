@@ -3,7 +3,7 @@
         "إنه يوم جميل\nفي الخارج،\nكالعادة.",
         "الطيور تغرّد،\nوالزهور\nتتفتح...",
         "في أيام كهذه،\nوحوش مثلي...",
-        "{call=/root/engine:_flick_first}{call=../..:head_anim:Serious}{wait=0.3}{sound=off}{font=GulimChe} لا تستطيع تحمل\nعدم الاكتراث \nبعد الآن.\n{font=Comic Sans MS}"
+        "{call=/root/engine:_flick_first}{call=../..:head_anim:Serious}{wait=0.3}{sound=off}{font=GulimChe}لا يمكنها تحمّل\nعدم الاكتراث\nبعد الآن.\n{font=Comic Sans MS}"
     ],
     "monster_string_1": [
         "{call=../..:head_anim:LookLeft}{sound=on}عودة جميلة إلى\nالأيام القديمة...\nنوعًا ما.",
@@ -25,7 +25,7 @@
     ],
     "monster_string_6": [
         "{call=../..:head_anim:LookLeft}ذلك الرجل\nمرّ من هنا\nاليوم.",
-        "{call=../..:head_anim:EyesClosed}وأخبرني، حسنًا،\nبكل ما أعرفه\nالآن."
+        "{call=../..:head_anim:EyesClosed}واخبرني... حسنًا،\nبكل ما أعرفه\nالآن."
     ],
     "monster_string_7": [
         "{call=../..:head_anim:EyesClosed}أفعالك،\nوقيودك...",
@@ -36,8 +36,8 @@
     ],
     "monster_string_9": [
         "{call=../..:head_anim:EyesClosed}حتى بعد أن\nحصلت على ما\nأردته...",
-        "{call=../..:head_anim:EyesClosed}وصلت إلى الملك\nوكل ذلك...\nومع هذا واصلت\nالمضي قدمًا.",
-        "{call=../..:head_anim:Saddo1}حتى عندما لم يكن هناك\nالكثير مما يمكن\nرؤيته."
+        "{call=../..:head_anim:EyesClosed}الوصول إلى الملك\nوكل ذلك...\nومع هذا ما زلتَ\nمستمراً.",
+        "{call=../..:head_anim:Saddo1}حتى عندما لم يكن هناك\nالكثير مما يمكن\nرؤيته.."
     ],
     "monster_string_10": [
         "{call=../..:sweat_anim:0}{call=/root/engine:pause_theme}{call=../..:head_anim:Normal}أوه صحيح،\nوقبل أن تأتي\nإلى هنا...",
@@ -100,7 +100,7 @@
         "{call=../..:head_anim:EyesClosed}{call=../..:torso_anim:Shrug}حسنًا، ها نحن ذا."
     ],
     "monster_string_21": [
-        "{call=/root/engine:pause_theme}{call=../..:head_anim:EyesClosed}{call=../..:body_anim:2}ايها الطفل...",
+        "{call=/root/engine:pause_theme}{call=../..:head_anim:EyesClosed}{call=../..:body_anim:2}ايها الصغير...",
         "{call=../..:head_anim:Sweat Saddo1}أتمانع في أخذ استراحة\nلفترة؟",
         "{call=../..:head_anim:Sweat Saddo1} بالتأكيد أحتاج إلى واحدة\nالآن.",
         "{call=../..:head_anim:Sweat Saddo1}هف......",
@@ -118,7 +118,7 @@
         "{call=../..:head_anim:EyesClosed}جميع الوحوش،\nحتى أولئك الذين\nحاولوا حمايتك...",
         "{call=../..:head_anim:Sweat Saddo1} ماتوا بسببك، بدون\nأي سبب وجيه\nعلى الإطلاق.",
         "{call=../..:head_anim:Sweat Saddo1}...",
-        "{call=../..:head_anim:EyesClosed}...",
+        "{call=../..:head_anim:EyesClosed}*تنهد*",
         "{call=../..:head_anim:Saddo3}هذا سيبدو سخيفاً...",
         "{call=../..:head_anim:Saddo3}انظر، ربما لم نتمكن بعد من\nفهم بعضنا البعض.",
         "{call=../..:head_anim:Sweat Saddo1}ربما كل ما تحتاجه حقًا\nهو\nقليل من القبول.",
@@ -153,7 +153,7 @@
     ],
     "monster_string_phase2_5": [
         "{call=../..:sweat_anim:0}{call=../..:head_anim:EyesClosed_P2}لو كنت مكانك،\nلتوقفت ببساطة.",
-        "{call=../..:head_anim:Wink_P2}استرخى،\nوأخذ استراحة...",
+        "{call=../..:head_anim:Wink_P2}استرخِ...\nوخذ استراحة...",
         "{call=../..:head_anim:Angry Eyesclosed_P2}وربما حتى كوّنت\nبعض الأصدقاء الجدد؟"
     ],
     "monster_string_phase2_6": [
