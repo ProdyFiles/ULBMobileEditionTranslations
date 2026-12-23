@@ -1,1 +1,7 @@
-{}
+{
+    "items": {
+        "Noodles": {
+            "name": "Noodle"
+        }
+    }
+}
