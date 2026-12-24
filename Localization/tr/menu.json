@@ -1,1 +1,51 @@
-{}
+{
+    "menu_buttons": [
+        "BAŞLA",
+        "EKSTRALAR",
+        "KONFİGÜRASYON",
+        "ÇIK"
+    ],
+    "back": [
+        "Buraya Basarak Geri Dön"
+    ],
+    "tabs": [
+        "-PERDE SEÇ-",
+        "-KONFİGÜRASYON-"
+    ],
+    "eras": [
+        "ESKI DÖNEM",
+        "ANA DÖNEM",
+        "BETA DÖNEMİ",
+        "ALFA DÖNEMİ"
+    ],
+    "enterextras": [
+        "Ekstralara Hoş Geldin!"
+    ],
+    "characters": [
+        "Sans(Eski)\nSLD 1 DEF 1\nBu sefer, o seni\ndurdurmak için tüm\ngücünu kullanacak!",
+        "Sans(Canon)\nSLD 1 DEF 1\nBu sefer, o seni\ndurdurmak için tüm\ngücünu kullanacak!",
+        "Sans(Beta)\nSLD 1 DEF 1\nBu sefer, o seni\ndurdurmak için tüm\ngücünu kullanacak!",
+        "Sans(Alfa)\nSLD 1 DEF 1\nBu sefer, o seni\ndurdurmak için tüm\ngücünu kullanacak!",
+        "Papyrus\nSLD 20 DEF 30\nNe kadarda zavallı\nbir iskelet...",
+        "Gaster\nSLD ?? DEF ??\n?????????????\n???????"
+    ],
+    "membersplash": [
+        "Bir Takım Arkadaşı Seç:"
+    ],
+    "spriters": [
+        "Sprite\nSzkraft220 tarafından",
+        "Sprite\nLit tarafından",
+        "Sprite\nMrky tarafından",
+        "Sprite\nZerJox tarafından",
+        "Sprite\nSubRaiN tarafından",
+        "Sprite\nMegaloSans tarafından"
+    ],
+    "pagelabel": [
+        "SAYFA"
+    ],
+    "settingslist": [
+        "Ana Ayarlar",
+        "Ses Ayarları",
+        "Kalite"
+    ]
+}
