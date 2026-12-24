@@ -1,7 +1,25 @@
 {
     "items": {
         "Noodles": {
-            "name": "Noodle"
+            "name": "Noodle",
+            "eat": "* Noodle'ı yedin.\n* {hp} Can kazandın!"
+        },
+        "L.Hero": {
+            "name": "E.Kahraman",
+            "eat": "* E.Kahraman'ı yedin.\n* {hp} Can kazandın!"
+        },
+        "Steak": {
+            "name": "Biftek",
+            "eat": "* Bifteği yedin.\n* {hp} Can kazandın!"
+        },
+        "Pie": {
+            "name": "Turta",
+            "eat": "* Turtayı yedin.\n* Canın fullendi."
+        },
+        "S.Piece": {
+            "name": "K.Parçası",
+            "eat": "* K.Parçasını yedin.\n* {hp} Can kazandın!"
         }
-    }
+    },
+    "item_page_label": "SAYFA"
 }
