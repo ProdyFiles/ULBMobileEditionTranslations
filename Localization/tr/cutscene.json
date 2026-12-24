@@ -6,7 +6,7 @@
         "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}hala bana sahipsin."
     ],
     "phase1dot5_part_2": [
-        "senin gibi bir 'şey'\nbunu nasıl anlayabilir?",
+        "senin gibi bir \"şey\"\nbunu nasıl anlayabilir?",
         "neden vazgeçtiğimi\nbilmek ister misin?",
         "{call=Enemy:head_anim:why}neden mi \"tembelleştim\"?",
         "{call=Enemy:head_anim:Saddo3 Bleed}*püff*",
@@ -29,7 +29,7 @@
         "bu noktadan sonra\npes etmek için hiçbir sebep yok.",
         "{call=Enemy:body_anim:2}{call=Cutscene:showsans}ve bana verilen\nbu son şansı\nmahvedemem.",
         "bedeli ne olursa olsun...",
-        "seni adalete teslim edecem.",
+        "seni adalete teslim edeceğim.",
         "seni öldürmenin imkansız\nolmayacağını kanıtlayacağım.",
         "{call=Cutscene:showmeyourgradi}ve bizim hissetiklerimizi\nsanada hissettireceğim.",
         "o hâlde, hazırlan, çocuk...",
