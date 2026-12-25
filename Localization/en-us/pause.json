@@ -1,6 +1,6 @@
 {
 	"phase_label": "Phase",
-	"ui_elements": [
+	"pause_elements": [
 		"CURRENT PROGRESS",
 		"BEST PROGRESS"
 	],
