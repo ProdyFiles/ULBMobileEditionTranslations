@@ -1,1 +1,25 @@
-{}
+{
+    "items": {
+        "Noodles": {
+            "name": "Fideos",
+            "eat": "* Te comiste los fideos.\n* Recuperaste {hp} HP!"
+        },
+        "L.Hero": {
+            "name": "Pan Legendario",
+            "eat": "* Te comiste el Pan Legendario.\n* Recuperaste {hp} HP!"
+        },
+        "Steak": {
+            "name": "bistec",
+            "eat": "* Te comiste el bistec.\n* Recuperaste {hp} HP!"
+        },
+        "Pie": {
+            "name": "Pastel",
+            "eat": "* Te comiste el pastel.\n* Tus puntos de vida estaban al máximo."
+        },
+        "S.Piece": {
+            "name": "Pieza S.",
+            "eat": "* Comiste el S.Piece.\n* Recuperaste {hp} HP!"
+        }
+    },
+    "item_page_label": "PÁGINA"
+}
