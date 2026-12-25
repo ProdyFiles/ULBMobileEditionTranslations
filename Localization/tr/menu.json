@@ -46,6 +46,48 @@
     "settingslist": [
         "Ana Ayarlar",
         "Ses Ayarları",
-        "Kalite"
+        "Kalite",
+        "Zorluk",
+        "Veri"
+    ],
+    "configureoptions": [
+        "Hata Ayıklama Modu: ",
+        "Kontrolleri Değiştir...",
+        "Diller:",
+        "Ana Ses:",
+        "Müzik Sesi:",
+        "Ses Efekti:",
+        "Tema:",
+        "El Feneri Kullan:",
+        "Görsel Efektler:",
+        "Aşama 3 Ses Efekti:"
+    ],
+    "controltype": [
+        "Çubuk",
+        "Yön Tuşları",
+        "Klavye"
+    ],
+    "controleditor": [
+        "UYGULA",
+        "VARSAYILAN",
+        "KAPAT",
+        "'C' Butonu"
+    ],
+    "lang_popup": [
+        "Dili Değiştir",
+        "Mevcut dili değiştirmek istediğine emin misin?\nOyun yeniden başlatılacak.",
+        "Devam Et",
+        "İptal"
+    ],
+    "theme_popup": [
+        "Temayı Değiştir",
+        "Mevcut temayı değiştirmek istediğine emin misin?\nOyun yeniden başlatılacak.",
+        "Devam Et",
+        "İptal"
+    ],
+    "themes": [
+        "En Sonuncu",
+        "Beta",
+        "Alfa"
     ]
 }
