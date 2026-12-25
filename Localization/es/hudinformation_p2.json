@@ -1,1 +1,15 @@
-{}
+{
+    "act_commands_p2": [
+        "* Checar",
+        "* Insultar"
+    ],
+    "act_flavor_1_p2": [
+        "* SANS 1 ATK 10 DEF\n* Sigue siendo el enemigo más fácil.\n* ...",
+        "* Ahora es mucho más serio\n{offset_x=32}que antes."
+    ],
+    "act_flavor_2_p2": [
+        "* le dices a Sans que no es nada\n{offset_x=32}contra ti.",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Wink_P2}* El empezó a reírse.\n* Pero volvió a ignorarte."
+    ],
+    "miss_p2": "BLOQUEAR"
+}
