@@ -1,1 +1,37 @@
-{}
+{
+    "portbywho": [
+        "Un port hecho por SubRaiN"
+    ],
+    "intro_text": [
+        "Monte Ebott, 201X{wait=0.3} {p_pause=on}\nUn humano escaló la montaña y\ncayó en las tierras de los\nmonstruos.",
+        "Para horror de los monstruos, el\nhumano comenzó a masacrar a todo\nser que se cruzara en su camino.",
+        "Sin importar cuánto esfuerzo costara poner fin\na aquella locura...",
+        "Siempre terminaba en vano.",
+        "Gracias a su DETERMINACIÓN, el\nhumano siempre triunfaría incluso\nsobre los monstruos más poderosos.",
+        "Sin embargo...",
+        "Alguien observaba desde lejos.",
+        "Las masacres iban y venían,\nhasta que...",
+        "30 rutas genocidas después...",
+        "Se toparon con una misteriosa puerta\nque nunca antes habían visto.",
+        "La curiosidad los invadió y\ngiraron el pomo de la puerta.",
+        "Una extraña figura yacía en el\ncentro de la habitación, inmóvil\ny completamente destrozada.",
+        "Cualquier intento de interactuar\ncon ella resultaba en vano.",
+        "De repente, huyó.",
+        "El humano cayó inconsciente.",
+        "La figura invisible se dirigió rápidamente\nhacia un pequeño pueblo\ncubierto de nieve.",
+        "Allí encontró un esqueleto llamado\nSans.",
+        "Para fortuna de la figura,\ndescubrió que el esqueleto poseía\nun gran conocimiento sobre muchas cosas.",
+        "Al considerarlo una herramienta valiosa,\ncomenzó a comunicarse con él\na menudo a través de sus fantasías.",
+        "Le hablaba de toda clase de cosas.",
+        "Entre ellas, también le reveló\ntodo lo que aquel humano\nhabía hecho.",
+        "Las masacres, el caos y\nla difícil situación.",
+        "Por supuesto, la fe del esqueleto se tambaleó profundamente.",
+        "Hasta que la figura le mostró\nque no eran simples palabras,\nsino que eran experiencias.",
+        "El esqueleto lo vio todo.\nY quedó paralizado por el horror.",
+        "[color=red]Sabía que no podía dejar que\naquello siguiera empeorando.[/color]",
+        "[color=red]Juró que haría todo lo que estuviera\nen sus manos, y que lo daría todo\nhasta su último aliento.[/color]"
+    ],
+    "presents_text": [
+        "[color=yellow]Presenta[/color]"
+    ]
+}
