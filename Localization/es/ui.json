@@ -1,1 +1,14 @@
-{}
+{
+    "ui_elements": [
+        "LV",
+        "HP",
+        "KR"
+    ],
+    "monster_name": [
+        "Sans"
+    ],
+    "mercy_commands": [
+        "* Perdonar"
+    ],
+    "stats_restore": "HP:\nRestaurados\nOBJETOS:\nRestaurados"
+}
