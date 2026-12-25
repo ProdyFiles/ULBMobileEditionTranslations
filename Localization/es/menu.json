@@ -1,7 +1,7 @@
 {
     "menu_buttons": [
         "COMENZAR",
-        "EXTRAs",
+        "EXTRAS",
         "AJUSTES",
         "SALIR"
     ],
@@ -9,11 +9,11 @@
         "Toca para volver"
     ],
     "tabs": [
-        "-SELECCIONA LA FASE-",
+        "-SELECCION DE FASES-",
         "-CONFIGURACION-"
     ],
     "enterextras": [
-        "Bienvenidos a EXTRAs!"
+        "Bienvenidos a los EXTRAS!"
     ],
     "characters": [
         "Sans (Legacy)\nAtaqué 1 Defensa 1\nEsta vez lo hará\nintentará hacer todo lo posible para\nDetenerte!",
@@ -27,7 +27,12 @@
         "Elige un integrante del equipó:"
     ],
     "spriters": [
-        ""
+        "Sprite hechos por\nSzkraft220",
+        "Sprite hechos por\nLit",
+        "Sprite hechos por\nMrky",
+        "Sprite hechos por\nZerJox",
+        "Sprite hechos por\nSubRaiN",
+        "Sprite hechos por\nMegaloSans"
     ],
     "pagelabel": [
         "PÁGINA"
@@ -48,7 +53,7 @@
         "Volumen de efectos:",
         "Tema:",
         "Habilitar Luces:",
-        null,
+        "Efectos en pantalla:",
         "Audio de la Fase 3:"
     ],
     "controltype": [
@@ -70,11 +75,19 @@
     ],
     "theme_popup": [
         "Cambio de tema",
-        "Seguro que quieres cambiar el tema?\nEl juego se reiniciará.",
+        "Estás seguro de que quieres cambiar\nel tema actual?\nEl juego se reiniciará.",
         "Continuar",
         "Cancelar"
     ],
     "themes": [
-        "Ultimo"
+        "Ultimo",
+        "Beta",
+        "Alpha"
+    ],
+    "eras": [
+        "ERA LEGACY",
+        "ERA CANONICA",
+        "ERA BETA",
+        "ERA ALPHA"
     ]
 }
