@@ -1,1 +1,20 @@
-{}
+{
+    "phase_label": "Fase",
+    "pause_elements": [
+        "PROGRESO ACTUAL",
+        "MEJOR PROGRESO"
+    ],
+    "preview_label": "Vista previa",
+    "horrorsans_label": "Batalla contra Horror Sans",
+    "zerjox_label": "Batalla contra ZerJox",
+    "catastrophe_label": "Batalla contra Underfell Sans",
+    "afterwhat_label": "DESPUÉS DE LA DISTRACCIÓN",
+    "warn_label": [
+        "Tu progreso se reiniciará. ¿Reiniciar?",
+        "Tu progreso se reiniciará. ¿Salir al menú?",
+        "REINICIAR",
+        "MENU PRINCIPAL",
+        "SI",
+        "NO"
+    ]
+}
