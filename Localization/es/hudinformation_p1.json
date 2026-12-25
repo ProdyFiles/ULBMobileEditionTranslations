@@ -1,1 +1,15 @@
-{}
+{
+    "act_commands_p1": [
+        "* Checar",
+        "* Burlarse"
+    ],
+    "act_flavor_1_p1": [
+        "* SANS 1 ATK 1 DEF\n* El enemigo más fácil.\n* Eso ya lo sabes.",
+        "* Pero ya no suele hacer bromas\n{offset_x=32}como antes."
+    ],
+    "act_flavor_2_p1": [
+        "* Le recuerdas a Sans que antes\n{offset_x=32}tampoco logró detenerte.",
+        "* A el ya no parece importarle."
+    ],
+    "miss_p1": "FALLO"
+}
