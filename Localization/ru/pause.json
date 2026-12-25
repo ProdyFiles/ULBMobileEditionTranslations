@@ -1,6 +1,6 @@
 {
     "phase_label": "Фаза",
-    "ui_elements": [
+    "pause_elements": [
         "ПРОЙДЕНО",
         "РЕКОРД"
     ],
