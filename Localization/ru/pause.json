@@ -1,1 +1,12 @@
-{}
+{
+    "phase_label": "Фаза",
+    "ui_elements": [
+        "ПРОЙДЕНО",
+        "РЕКОРД"
+    ],
+    "preview_label": "Превью",
+    "horrorsans_label": "Битва с Хоррор Сансом",
+    "zerjox_label": "Битва с ЗерДжоксом",
+    "catastrophe_label": "Битва с Фелл Сансом",
+    "afterwhat_label": "ПОСЛЕ КРАХА"
+}
