@@ -1,6 +1,6 @@
 {
     "flavor_text_p1": [
-        null,
+        "* Error!",
         "* Sans finalmente lo está dando\n{offset_x=32}todo.",
         "* Solo sigue atacando.",
         "* No te distraigas, sigue atacando.",
@@ -8,7 +8,7 @@
         "* De cierta manera, esta batalla te llena\n{offset_x=32}de Nostalgia.",
         "* Vamos, sigue atacando.",
         "* No te detengas, sigue atacando.",
-        "* continúa atacando.",
+        "* Sans está empezando a verse cansado.",
         "* Sans parece estar cada vez más\n{offset_x=32}cansado.",
         "* Los movimientos de Sans se vuelven cada vez\n{offset_x=32}más lentos.",
         "* No bajes el ritmo, sigue atacando.",
@@ -24,7 +24,7 @@
         "* Sans te está perdonando."
     ],
     "flavor_text_p2": [
-        null,
+        "* Error!",
         "* Sans va en serio ahora.",
         "* Sans ya no parece estar jugando.",
         "* no dejes de atacar, continúa.",
@@ -49,7 +49,7 @@
         "* Sans te está perdonando."
     ],
     "flavor_text_p3": [
-        null,
+        "* Error!",
         "* Que es lo que acaba de pasar?",
         "* Solo acaba con el de una vez.",
         "* solo acaba con el de una vez.",
