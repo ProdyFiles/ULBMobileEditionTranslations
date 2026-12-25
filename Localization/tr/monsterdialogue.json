@@ -1,1 +1,20 @@
-{}
+{
+    "monster_string_0": [
+        "Bugün, her zamanki\ngibi çok güzel\nbir gün.",
+        "kuşlar şarkı\nsöylüyor, çiçekler\naçıyor...",
+        "Böyle günlerde, benim\ngibi canavarlar...",
+        "{call=/root/engine:_flick_first}{call=../..:head_anim:Serious}{wait=0.3}{sound=off}{font=GulimChe}Artık Aldırmazlık\nEdecek Lüksüm\nYok.\n{font=Comic Sans MS}"
+    ],
+    "monster_string_1": [
+        "{call=../..:head_anim:LookLeft}{sound=on}eski günlere güzel\nbir gönderme...\nsayılır.",
+        "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}ama bu daha\nsadece başlangıç."
+    ],
+    "monster_string_2": [
+        "{call=../..:head_anim:EyesClosed}heh heh heh...",
+        "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}burada sadece\ndurup yiyeceğimi\nzannetmiyordun,\ndeğil mi?",
+        "{call=../..:head_anim:Saddo1}{call=../..:torso_anim:Normal}ben bundan daha iyi\nbildiğini zannediyordum."
+    ],
+    "monster_string_3": [
+        "{call=../..:head_anim:EyesClosed} yani, şimdiye\nkadar, ben asla\nne yaptığını\nbilmezdim."
+    ]
+}
