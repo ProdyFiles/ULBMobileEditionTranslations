@@ -1,5 +1,61 @@
 {
     "phase1dot5_part_1": [
-        "..."
+        "...",
+        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}Pero mira eso.",
+        "{call=Enemy:head_anim:why}Puedo darme cuenta por esa mirada \nen tus ojos de que esto no te resulta\nmuy familiar.",
+        "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}Todavía me tienes."
+    ],
+    "phase1dot5_part_2": [
+        "Cómo podrías tú, entre todas\nlas \"cosas\", entender esto?",
+        "Quieres saber por qué me\nhe rendido?",
+        "{call=Enemy:head_anim:why}Por qué me he vuelto \"perezoso\"?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}*jadeo*",
+        "{call=Enemy:head_anim:EyesClosed Bleed}Simplemente no tiene sentido. No importa lo que pase, las esperanzas y los sueños siempre se harán añicos y volverán a cero.",
+        "Los monstruos como nosotros parecen\nexistir únicamente para someterse a tu\nvoluntad, como si fueras algún tipo de dios.",
+        "Están ahí únicamente para\nactuar como personajes secundarios en\ntu tan magnífico\nviaje...",
+        "{call=Cutscene:spritecheck:1}{call=Enemy:head_anim:why}O simplemente están ahí\npara morir."
+    ],
+    "phase1dot5_part_3": [
+        "{call=Enemy:head_anim:why}Acaso eso no te molesta\nen lo más mínimo?",
+        "Nuestro sufrimiento para tu propio\nplacer?",
+        "{call=Enemy:head_anim:Saddo3 Bleed}Dios.",
+        "Cuándo tendremos por fin un\nfinal feliz?",
+        "{call=Enemy:head_anim:EyesClosed Bleed}. . .",
+        "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}?!"
+    ],
+    "phase1dot5_part_4": [
+        "{call=Cutscene:destroyhp}{call=Enemy:head_anim:getting started wink}hehe.",
+        "{call=Cutscene:johnturnonthemusic}{call=Cutscene:hidesans}{call=Enemy:head_anim:getting started}{call=Enemy:legs_anim:Normal}Supongo que tengo otra\noportunidad de darte en el hueso, eh?",
+        "En este punto, no habría razón\npara rendirse.",
+        "{call=Enemy:body_anim:2}{call=Cutscene:showsans}Y no puedo arruinar esta\núltima oportunidad que\nme han dado.",
+        "No importa lo que cueste...",
+        "Te haré pagar por tus actos.",
+        "Te demostraré que acabar contigo\nno es imposible.",
+        "{call=Cutscene:showmeyourgradi}Y te haré sentir\nel mismo sufrimiento que vivimos.",
+        "Así que, prepárate, niño...",
+        "{call=Enemy:eyesglow}{call=Enemy:head_anim:MAD LAD}Porque lo que se te viene encima\nserá mucho\npeor que antes."
+    ],
+    "phase2dot5_part_1": [
+        "A quien engaño?",
+        "Incluso cuando me esforcé al máximo,\nseguí sin poder vencerte.",
+        "Porque estás tan decidido a seguir adelante...",
+        "Y sé que tú no vas a parar hasta conseguir\ntú \"objetivo\"."
+    ],
+    "phase2dot5_part_2": [
+        "Ya he perdido la esperanza.",
+        "Ya no puedo seguir adelante...",
+        "He vuelto a fallar en detenerte una vez\nmás, niño.",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}Perdón a todos, supongo que después de todo sigo siendo\nel mismo esqueleto holgazán de siempre."
+    ],
+    "phase3_part_1": [
+        "Te lo imaginas?",
+        "Un mundo donde por fin todo\nesté en paz.",
+        "En un mundo, donde nadie deba de\nmorir."
+    ],
+    "phase3_part_2": [
+        "Un mundo tan perfecto como ese puede\nexistir..."
+    ],
+    "phase3_part_3": [
+        "Sin ti."
     ]
 }
