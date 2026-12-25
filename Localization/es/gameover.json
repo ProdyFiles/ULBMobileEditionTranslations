@@ -1,1 +1,15 @@
-{}
+{
+    "game_over_elements": [
+        "JUEGO",
+        "ACABADO"
+    ],
+    "game_over_text": [
+        "Muy interesante...",
+        "Aún no te has rendido?",
+        "Bueno, vamos a ver si tu\nCambiaste"
+    ],
+    "game_over_options": [
+        "Reiniciar",
+        "Menu"
+    ]
+}
