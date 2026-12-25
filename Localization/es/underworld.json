@@ -1,1 +1,114 @@
-{}
+{
+    "secret": [
+        "¡WOW, HAS ENCONTRADO UN SECRETO!"
+    ],
+    "skip": [
+        "[color=#ffff0055]Doble toque para saltar[/color]",
+        "[color=#ffff0055]Toca para saltar[/color]"
+    ],
+    "lastcorridor_firstenc": [
+        "* hola.",
+        "* Has estado ocupado, ¿eh?",
+        "* je je je... como siempre.",
+        "* Entonces, tengo una pregunta\n{offset_x=40}para ti.",
+        "* pero esta vez, es una\n{offset_x=40}diferente.",
+        "* ¿Cómo crees que tus\n{offset_x=40}acciones han cambiado\n{offset_x=40}este mundo?",
+        "* sigues sin ser muy\n{offset_x=40}hablador, eh?",
+        "* bueno, eso no importa\n{offset_x=40}de todos modos.",
+        "* ya puedes dejar de fingir.\n{offset_x=40}ya lo sé todo.",
+        "* Y qué voy a hacer ahora?",
+        "* Bueno, lo verás muy\n{offset_x=40}pronto.",
+        "* ...{sound=off}",
+        "{call=Underworld:skiplabeldie}{call=Underworld:aggression}* vayamos directo\n{offset_x=40}al grano."
+    ],
+    "lastcorridor_repeat": [
+        "* hey.",
+        "* esa expresión que tienes\n{offset_x=40}en el rostro...",
+        "* es la misma expresión que\n{offset_x=40}he visto tantas veces\n{offset_x=40}antes.",
+        "* jeje...{sound=off}",
+        "{call=Underworld:skiplabeldie}{call=Underworld:aggression}* vayamos directo\n{offset_x=40}al asunto."
+    ],
+    "pacifist_hall": [
+        "* me alegra que por fin\n{offset_x=40}todo esto haya terminado, después de tanto tiempo...",
+        "* podemos ponerle fin\n{offset_x=40}a esta pesadilla.",
+        "* confío en que arreglarás\n{offset_x=40}las cosas cuando regreses.",
+        "* adiós niño."
+    ],
+    "throneroom": [
+        "* Te atrapé!",
+        "* ¿Qué? ¿De verdad creíste\n{offset_x=40}que te dejaría ir\n{offset_x=40}tan fácilmente?",
+        "* ¡Oh, por favor!",
+        "* Nunca te olvidarías\n{offset_x=40}de tu mejor amigo,\n{offset_x=40}¿verdad?",
+        "* Bueno...",
+        "* Y yo que intentaba\n{offset_x=40}estar a tu lado...",
+        "* En fin, te traje una\n{offset_x=40}pequeña sorpresa!",
+        "* Mientras peleabas contra\n{offset_x=40}ese saco de basura sonriente\n{offset_x=40}de ahí...",
+        "* El mismísimo rey\n{offset_x=40}ha estado observándote todo este tiempo!",
+        "* Y también escuchó\n{offset_x=40}las mejores partes!",
+        "* No es así?"
+    ],
+    "throneroom_asgorejoins": [
+        "* Suspiro...",
+        "* En efecto.",
+        "{voice=Flowey}* Sin embargo, esto es\n{offset_x=40}bastante desafortunado para ti, amigo.",
+        "{voice=Flowey}* Este es el final de tu\n{offset_x=40}viaje!",
+        "{voice=Flowey}* Vaya, y pensar que has\n{offset_x=40}desperdiciado todos tus\n{offset_x=40}esfuerzos...",
+        "{voice=Flowey}* Y todo solo para llegar\n{offset_x=40}al final...",
+        "{voice=Flowey}* Bueno, ahí lo tienes.\n{offset_x=40}Es un callejón sin salida!",
+        "* Terminemos con esto\n{offset_x=40}de una vez.",
+        "{call=/root/Underworld:asgorerotatepls}* . . .",
+        "* Para serte sincero...\n{offset_x=40}nunca quise tener que hacer\n{offset_x=40}esto otra vez.",
+        "* Pero a estas alturas es obvio...",
+        "* No tienes ninguna posibilidad de redención.",
+        "* A dondequiera que ibas,\n{offset_x=40}solo buscabas sembrar\n{offset_x=40}destrucción y caos.",
+        "* Y en cada uno de esos\n{offset_x=40}momentos...",
+        "* Fue MI gente quien tuvo que soportar\n{offset_x=40}todo ese sufrimiento.",
+        "* Pero ahora...",
+        "* Estoy dispuesto a acabar\n{offset_x=40}con esto de una vez por todas.",
+        "* . . ."
+    ],
+    "throneroom_asgoreballsheskiller": [
+        "* Adiós, humano."
+    ],
+    "surface": [
+        "* . . .",
+        "* (Suspiro)",
+        "{voice=Flowey}* No pareces muy\n{offset_x=40}satisfecho con lo que\n{offset_x=40}has conseguido.",
+        "{voice=Flowey}* Creí que llegar a la\n{offset_x=40}superficie era tu principal\n{offset_x=40}objetivo.",
+        "{voice=Flowey}* Acaso cambió algo\n{offset_x=40}al respecto?",
+        "* Si...",
+        "* Llegar a la superficie\n{offset_x=40}era mi principal objetivo...",
+        "* Y por fin he conseguido\n{offset_x=40}destruir la barrera\n{offset_x=40}después de un muy...",
+        "* Muchísimo tiempo...",
+        "* . . .",
+        "* Pero ahora parece que eso\n{offset_x=40}ya ni siquiera importa.",
+        "* He perdido a cientos de\n{offset_x=40}monstruos inocentes...",
+        "* A manos de un niño cuyo\n{offset_x=40}único objetivo era\n{offset_x=40}destruir...",
+        "* Y aniquilar todo cuanto\n{offset_x=40}se cruzara en su camino.",
+        "* Y lo más lamentable de todo\n{offset_x=40}es que...",
+        "* Que no solo es culpa suya,\n{offset_x=40}sino que también mía.",
+        "* Si tan solo hubiera actuado\n{offset_x=40}mucho antes...",
+        "* Quizás las cosas no se verían\n{offset_x=40}tan sombrías\n{offset_x=40}en este momento.",
+        "* . . .",
+        "* Sea lo que sea que dijo\n{offset_x=40}ese esqueleto antes...\n{offset_x=40}tenía razón.",
+        "* Durante todo este tiempo, apenas\n{offset_x=40}he hecho algo para\n{offset_x=40}evitar que esto sucediera.",
+        "* He fracasado en mi intento de\n{offset_x=40}salvar a mi pueblo de este genocidio masivo.",
+        "* No he actuado cuando\n{offset_x=40}realmente más importaba\n{offset_x=40}hacerlo.",
+        "* Y lo más importante...",
+        "* He fracasado al intentar\n{offset_x=40}acabar con este niño humano...",
+        "* ... hasta ahora.",
+        "{voice=Flowey}* . . .",
+        "{voice=Flowey}* Bueno, por muy sombría que\n{offset_x=40}haya resultado esta\n{offset_x=40}situación...",
+        "{voice=Flowey}* Míralo por el lado\n{offset_x=40}positivo!",
+        "{voice=Flowey}* Por fin lograste ponerle\n{offset_x=40}fin al reinado de muerte\n{offset_x=40}de este humano!",
+        "{voice=Flowey}* Y evitaste que exterminaran\n{offset_x=40}por completo a todos los \n{offset_x=40} monstruos!",
+        "* . . .",
+        "* Creo que tienes razón.",
+        "* Bueno, ya que estamos\n{offset_x=40}aquí...",
+        "* Creo que por fin ha llegado\n{offset_x=40}el momento."
+    ],
+    "surface_bye": [
+        "* Alphys?",
+        "* Que los monstruos se\n{offset_x=40}preparen. Es hora de\n{offset_x=40}subir a la superficie."
+    ]
+}
