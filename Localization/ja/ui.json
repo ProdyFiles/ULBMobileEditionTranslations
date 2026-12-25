@@ -1,1 +1,13 @@
-{}
+{
+    "ui_elements": [
+        "LV",
+        "HP",
+        "KR"
+    ],
+    "monster_name": [
+        "サンズ"
+    ],
+    "mercy_commands": [
+        "※ にがす"
+    ]
+}
