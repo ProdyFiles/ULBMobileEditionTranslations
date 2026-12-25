@@ -1,0 +1,12 @@
+{
+	"phase_label": "Phase",
+	"ui_elements": [
+		"CURRENT PROGRESS",
+		"BEST PROGRESS"
+	],
+	"preview_label": "Preview",
+	"horrorsans_label": "Horror Sans Battle",
+	"zerjox_label": "ZerJox Battle",
+	"catastrophe_label": "Underfell Sans Battle",
+	"afterwhat_label": "AFTER DESTRACTION"
+}
