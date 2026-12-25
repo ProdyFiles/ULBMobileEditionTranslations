@@ -1,1 +1,13 @@
-{}
+{
+    "news_title": "Noticias",
+    "news_labels": [
+        "Cargando noticias...",
+        "No se pudo cargar la noticia (code %d)",
+        "Formato de noticia no válido",
+        "Error en la red",
+        "Aún no hay noticias",
+        "CARGANDO IMAGEN...",
+        "ERROR DE CARGA DE IMAGEN",
+        "ERROR DE FORMATO DE IMAGEN"
+    ]
+}
