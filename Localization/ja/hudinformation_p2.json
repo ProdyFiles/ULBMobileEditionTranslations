@@ -1,1 +1,15 @@
-{}
+{
+    "act_commands_p2": [
+        "※ ぶんせき",
+        "※ 侮辱"
+    ],
+    "act_flavor_1_p2": [
+        "※ サンズ 1 ATK 1 DEF\n※ 彼は相変わらず一番倒しやすい敵だ……\n※ . . .",
+        "※ 彼は以前より\n{offset_x=32}真剣になった。"
+    ],
+    "act_flavor_2_p2": [
+        "※ あなたは サンズに じぶんと くらべると\n{offset_x=32}かれは なさけない ホネの かたまりだと つげる。",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Wink_P2}※ 彼は笑い出した。\n※ そして、またあなたを無視した。"
+    ],
+    "miss_p2": "BLOCK"
+}
