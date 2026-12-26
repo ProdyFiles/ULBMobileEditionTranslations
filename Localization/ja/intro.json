@@ -1,1 +1,11 @@
-{}
+{
+    "presents_text": [
+        "[color=yellow]しょうかい[/color]"
+    ],
+    "portbywho": [
+        "SubRaiNによって作成された移植版"
+    ],
+    "intro_text": [
+        "エボット山、201X{wait=0.3}{p_pause=on}\nニンゲンが山に登り、\nモンスターの領域へと\n落ちた。"
+    ]
+}
