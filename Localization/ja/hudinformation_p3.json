@@ -1,1 +1,9 @@
-{}
+{
+    "act_commands_p3": [
+        "※ ぶんせき"
+    ],
+    "act_flavor_1_p3": [
+        "{voice=Evil Flowey}[color=red]※ 彼が誰なのか、あなたはもう知っている。\n※ さあ、とどめを刺せ。"
+    ],
+    "miss_p3": "NO EFFECT"
+}
