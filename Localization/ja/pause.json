@@ -1,1 +1,11 @@
-{}
+{
+    "phase_label": "フェーズ",
+    "pause_elements": [
+        "げんざいの しんちょく",
+        "ベストきろく"
+    ],
+    "preview_label": "プレビュー",
+    "horrorsans_label": "ホラーサンズ バトル",
+    "zerjox_label": "ZerJox バトル",
+    "catastrophe_label": "Underfellサンズ バトル"
+}
