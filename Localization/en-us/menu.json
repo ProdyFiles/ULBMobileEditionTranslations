@@ -60,7 +60,11 @@
         "Theme:",
         "Use Flashlight:",
         "Shaders:",
-        "Phase 3 SFX:"
+        "Phase 3 SFX:",
+        "Damage:",
+        "No Heal Mode:",
+        "No Hit Mode:",
+        "Screen Rotations:"
     ],
     "controltype": [
         "Stick",
