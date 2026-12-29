@@ -2,11 +2,11 @@
 
 Official community localization repository for **Undertale Last Breath: Mobile Edition** (a free, non-commercial fan game).
 
-Translations are hosted and managed via [Hosted Weblate](https://weblate.org).
+Translations are hosted and managed via [Crowdin](https://crowdin.com/project/ulb-mobile-edition).
 
 ## How to Contribute
 
-1. Go to the [ULB: Mobile Edition project on Weblate](https://weblate.org).
+1. Go to the [ULB: Mobile Edition project on Crowdin](https://crowdin.com/project/ulb-mobile-edition).
 2. Sign in or create a free account.
 3. Choose your language (or request a new one) and start translating!
 
@@ -36,7 +36,7 @@ Many strings contain special engine commands and variables — **keep them stric
   3. **Credits screen:** Developer nicknames, testers, and team names (such as `ZerJox`, `SubRaiN`, `McatR`, `IMAGINATION`) must not be translated, though team roles can be translated (except the word `"TEAM"` in the `TEAM IMAGINATION` label!).
 
 ### 4. Important JSON formatting tip
-* **Quotes inside text:** If you need to use quotation marks inside a dialogue line, write `\"` with a backslash or use single quotes `'...'` so you don't break the file structure.
+* **Quotes inside text:** If you edit the JSON files by hand and need quotation marks inside a dialogue line, write `\"` with a backslash or use single quotes `'...'` so you don't break the file structure.
 
 
 ---
