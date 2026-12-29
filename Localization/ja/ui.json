@@ -1,14 +1,14 @@
 {
-    "ui_elements": [
-        "LV",
-        "HP",
-        "KR"
-    ],
-    "monster_name": [
-        "サンズ"
-    ],
-    "mercy_commands": [
-        "※ にがす"
-    ],
-    "stats_restore": "HP:\nかいふくした\nアイテム:\nかいふくした"
+	"ui_elements": [
+		"LV",
+		"HP",
+		"KR"
+	],
+	"monster_name": [
+		"サンズ"
+	],
+	"mercy_commands": [
+		"※ にがす"
+	],
+	"stats_restore": "HP:\nかいふくした\nアイテム:\nかいふくした"
 }
