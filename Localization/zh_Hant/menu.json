@@ -60,7 +60,11 @@
         "曲子：",
         "開手電筒：",
         "濾鏡：",
-        "第三階段音效："
+        "第三階段音效：",
+        "Damage:",
+        "No Heal Mode:",
+        "No Hit Mode:",
+        "Screen Rotations:"
     ],
     "controltype": [
         "虛擬搖桿",
