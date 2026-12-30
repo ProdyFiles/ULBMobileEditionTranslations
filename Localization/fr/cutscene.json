@@ -34,5 +34,28 @@
         "{call=Cutscene:showmeyourgradi}et je vais te faire vivre\nce que tu nous a fait.",
         "alors, prépare toi, gamin...",
         "{call=Enemy:eyesglow}{call=Enemy:head_anim:MAD LAD}parce que tu va te faire\nowned bien plus fort\nqu'avant."
+    ],
+    "phase2dot5_part_1": [
+        "who am i kidding?",
+        "even when i tried harder,\ni still couldn't beat you.",
+        "cause' you're so determined to\ngo forward...",
+        "and you won't stop until\nyou finish your \"goal\"."
+    ],
+    "phase2dot5_part_2": [
+        "i have given up hope now.",
+        "i can't go any further...",
+        "i have failed to stop you again,\nkid.",
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}sorry everyone, guess i'm still just\nthat lazy skeleton after all."
+    ],
+    "phase3_part_1": [
+        "Can you imagine it?",
+        "A world, in which everything is\nat peace.",
+        "A world, where no one has to\ndie."
+    ],
+    "phase3_part_2": [
+        "A perfect world like that can\nexist..."
+    ],
+    "phase3_part_3": [
+        "Without you."
     ]
 }

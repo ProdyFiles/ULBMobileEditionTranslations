@@ -12,6 +12,12 @@
         "-SELECCION DE FASES-",
         "-CONFIGURACION-"
     ],
+    "eras": [
+        "ERA LEGACY",
+        "ERA CANONICA",
+        "ERA BETA",
+        "ERA ALPHA"
+    ],
     "enterextras": [
         "Bienvenidos a los EXTRAS!"
     ],
@@ -54,7 +60,11 @@
         "Tema:",
         "Habilitar Luces:",
         "Efectos en pantalla:",
-        "Audio de la Fase 3:"
+        "Audio de la Fase 3:",
+        "Damage:",
+        "No Heal Mode:",
+        "No Hit Mode:",
+        "Screen Rotations:"
     ],
     "controltype": [
         "Palo",
@@ -83,11 +93,5 @@
         "Ultimo",
         "Beta",
         "Alpha"
-    ],
-    "eras": [
-        "ERA LEGACY",
-        "ERA CANONICA",
-        "ERA BETA",
-        "ERA ALPHA"
     ]
 }

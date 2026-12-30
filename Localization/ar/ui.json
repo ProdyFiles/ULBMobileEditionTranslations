@@ -1,14 +1,14 @@
 {
-    "ui_elements": [
-        "لف",
-        "صحه",
-        "كا"
-    ],
-    "monster_name": [
-        "سانس"
-    ],
-    "mercy_commands": [
-        "* ارحم"
-    ],
-    "stats_restore": "الصحه:\nتم التعافي\nالعناصر:\nتم التعافي"
+	"ui_elements": [
+		"لف",
+		"صحه",
+		"كا"
+	],
+	"monster_name": [
+		"سانس"
+	],
+	"mercy_commands": [
+		"* ارحم"
+	],
+	"stats_restore": "الصحه:\nتم التعافي\nالعناصر:\nتم التعافي"
 }

@@ -1,20 +1,20 @@
 {
-    "phase_label": "フェーズ",
-    "pause_elements": [
-        "げんざいの しんちょく",
-        "ベストきろく"
-    ],
-    "preview_label": "プレビュー",
-    "horrorsans_label": "ホラーサンズ バトル",
-    "zerjox_label": "ZerJox バトル",
-    "catastrophe_label": "Underfellサンズ バトル",
-    "afterwhat_label": "アフターデストラクション",
-    "warn_label": [
-        "げんざいの しんちょくが リセットされます。さいきどうしますか？",
-        "げんざいの しんちょくが リセットされます。メニューに もどりますか？",
-        "リスタート",
-        "メインメニュー",
-        "はい",
-        "いいえ"
-    ]
+	"phase_label": "フェーズ",
+	"pause_elements": [
+		"げんざいの しんちょく",
+		"ベストきろく"
+	],
+	"preview_label": "プレビュー",
+	"horrorsans_label": "ホラーサンズ バトル",
+	"zerjox_label": "ZerJox バトル",
+	"catastrophe_label": "Underfellサンズ バトル",
+	"afterwhat_label": "アフターデストラクション",
+	"warn_label": [
+		"げんざいの しんちょくが リセットされます。さいきどうしますか？",
+		"げんざいの しんちょくが リセットされます。メニューに もどりますか？",
+		"リスタート",
+		"メインメニュー",
+		"はい",
+		"いいえ"
+	]
 }

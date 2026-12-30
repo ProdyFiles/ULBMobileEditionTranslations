@@ -1,1 +1,20 @@
-{}
+{
+	"phase_label": "Phase",
+	"pause_elements": [
+		"CURRENT PROGRESS",
+		"BEST PROGRESS"
+	],
+	"preview_label": "Preview",
+	"horrorsans_label": "Horror Sans Battle",
+	"zerjox_label": "ZerJox Battle",
+	"catastrophe_label": "Underfell Sans Battle",
+	"afterwhat_label": "AFTER DESTRACTION",
+	"warn_label": [
+		"Your progress will be reset. Restart?",
+		"Your progress will be reset. Quit to menu?",
+		"RESTART",
+		"MAIN MENU",
+		"YES",
+		"NO"
+	]
+}

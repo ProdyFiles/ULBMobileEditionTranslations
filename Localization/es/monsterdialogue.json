@@ -1,4 +1,19 @@
 {
+    "monster_string_0": [
+        "Es un día hermoso,\nahí afuera,\ncomo siempre.",
+        "Los pájaros cantan,\nlas flores\nflorecen...",
+        "En días como este,\nlos monstruos como yo...",
+        "{call=/root/engine:_flick_first}{call=../..:head_anim:Serious}{wait=0.3}{sound=off}{font=GulimChe}Ya No Puedo\nPermitirme\nSeguir Sin\nPreocuparme.\n{font=Comic Sans MS}"
+    ],
+    "monster_string_1": [
+        "{call=../..:head_anim:LookLeft}{sound=on}Un bonito recuerdo\nde los viejos tiempos...\nmás o menos.",
+        "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}Pero esto apenas\nes el comienzo."
+    ],
+    "monster_string_2": [
+        "{call=../..:head_anim:EyesClosed}Je, je, je...",
+        "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}Sabes que no voy a\nquedarme de brazos\ncruzados y aceptarlo,\nverdad?",
+        "{call=../..:head_anim:Saddo1}{call=../..:torso_anim:Normal}Creí que eras más\ninteligente que esto."
+    ],
     "monster_string_3": [
         "{call=../..:head_anim:EyesClosed}¿Sabes? Hasta ahora,\nnunca había sabido\nqué era lo que\nestabas haciendo."
     ],
@@ -111,6 +126,9 @@
         "{call=../..:head_anim:Normal}pero esta vez\nserás tú quien\ndé el primer\npaso, de acuerdo?",
         "{call=../..:head_anim:Wink}vamos, chico.\nconfío en\nti."
     ],
+    "monster_string_22": [
+        ".  .  ."
+    ],
     "monster_string_phase2_0": [
         "{call=../..:head_anim:EyesClosed_P2}heh..",
         "{call=../..:head_anim:Wink_P2}{call=../..:torso_anim:Shrug_P2}no creas que voy a caer tan\nfácilmente.",
@@ -174,22 +192,21 @@
         "{font=GulimChe}{voice=gast3}solo por esta oportunidad\nde poder finalmente\nestar frente a ti.",
         "{font=GulimChe}{voice=gast3}ha llegado la hora\nde ponerle fin a tu\n\"juego\"..."
     ],
-    "monster_string_0": [
-        "Es un día hermoso,\nahí afuera,\ncomo siempre.",
-        "Los pájaros cantan,\nlas flores\nflorecen...",
-        "En días como este,\nlos monstruos como yo...",
-        "{call=/root/engine:_flick_first}{call=../..:head_anim:Serious}{wait=0.3}{sound=off}{font=GulimChe}Ya No Puedo\nPermitirme\nSeguir Sin\nPreocuparme.\n{font=Comic Sans MS}"
-    ],
-    "monster_string_1": [
-        "{call=../..:head_anim:LookLeft}{sound=on}Un bonito recuerdo\nde los viejos tiempos...\nmás o menos.",
-        "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}Pero esto apenas\nes el comienzo."
-    ],
-    "monster_string_2": [
-        "{call=../..:head_anim:EyesClosed}Je, je, je...",
-        "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}Sabes que no voy a\nquedarme de brazos\ncruzados y aceptarlo,\nverdad?",
-        "{call=../..:head_anim:Saddo1}{call=../..:torso_anim:Normal}Creí que eras más\ninteligente que esto."
-    ],
-    "monster_string_22": [
-        ".  .  ."
+    "sanesss_monster_string_phase3_0": [
+        "{call=../..:head_anim:???_P3}...",
+        "{call=../..:head_anim:Wha_P3}what just happened?",
+        "{call=../..:head_anim:huh_P3}..?",
+        "{call=../..:head_anim:Ey_P3}oh hey there!",
+        "i see that you\nhave finally\narrived huh?",
+        "{call=../..:head_anim:Eyesclosed_P3}{call=/root/engine:enigma_intro}oh well, kid.",
+        "{call=../..:head_anim:heh_P3}you will now face\nsomething that\nyou will hardly\nforget.",
+        "{call=../..:head_anim:Eyesclosed_P3}i have told you\nfrom many genocide\nroutes before...",
+        "{call=../..:head_anim:hefff_P3}reset.",
+        "{call=../..:head_anim:Normal_P3}but you didn't\nlisten to me.",
+        "{call=../..:head_anim:hefff_P3}you could have\nfixed all this in\nonly a press of\na button.",
+        "you could made\nyour decision, and\nfinally have a\ngood ending.",
+        "{call=../..:head_anim:Eyesclosed_P3}but now, it's\ntoo late.",
+        "now you will\nface out\nyour. . .",
+        "{call=../..:legs_anim:Sanesss}{call=/root/engine:enigma_stop}{call=/root/engine:sanesss_setup}bad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom."
     ]
 }

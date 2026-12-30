@@ -1,4 +1,7 @@
 {
+    "presents_text": [
+        "[color=yellow]Presenta[/color]"
+    ],
     "portbywho": [
         "Un port hecho por SubRaiN"
     ],
@@ -30,8 +33,5 @@
         "El esqueleto lo vio todo.\nY quedó paralizado por el horror.",
         "[color=red]Sabía que no podía dejar que\naquello siguiera empeorando.[/color]",
         "[color=red]Juró que haría todo lo que estuviera\nen sus manos, y que lo daría todo\nhasta su último aliento.[/color]"
-    ],
-    "presents_text": [
-        "[color=yellow]Presenta[/color]"
     ]
 }

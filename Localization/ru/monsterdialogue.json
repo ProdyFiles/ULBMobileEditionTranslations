@@ -10,7 +10,7 @@
         "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}но это только\nначало."
     ],
     "monster_string_2": [
-        "{call=../..:head_anim:EyesClosed}хех, хех, хех... ",
+        "{call=../..:head_anim:EyesClosed}хех, хех, хех...",
         "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}ты же знаешь,\nчто я не буду\nпросто стоять и\nтерпеть это,\nверно?",
         "{call=../..:head_anim:Saddo1}{call=../..:torso_anim:Normal}я думал, у тебя\nхватит ума так\nне делать."
     ],
@@ -191,5 +191,22 @@
         "{font=GulimChe}{voice=gast3}...Аномалия.",
         "{font=GulimChe}{voice=gast3}Ради одного этого\nшанса встретиться\nлицом к лицу.",
         "{font=GulimChe}{voice=gast3}Пора твоей \"игре\"\nподойти к\nконцу..."
+    ],
+    "sanesss_monster_string_phase3_0": [
+        "{call=../..:head_anim:???_P3}...",
+        "{call=../..:head_anim:Wha_P3}что только что\nпроизошло?",
+        "{call=../..:head_anim:huh_P3}..?",
+        "{call=../..:head_anim:Ey_P3}oh hey there!",
+        "смотрю, ты\nвсё-таки\nпришёл, да?",
+        "{call=../..:head_anim:Eyesclosed_P3}{call=/root/engine:enigma_intro}ну что ж, малой.",
+        "{call=../..:head_anim:heh_P3}сейчас ты\nстолкнёшься с тем,\nчто вряд ли\nзабудешь.",
+        "{call=../..:head_anim:Eyesclosed_P3}я уже говорил тебе\nза столько путей\nгеноцида до этого...",
+        "{call=../..:head_anim:hefff_P3}сбрось.",
+        "{call=../..:head_anim:Normal_P3}но ты не стал\nменя слушать.",
+        "{call=../..:head_anim:hefff_P3}ты мог бы\nвсё это исправить\nлишь нажатием\nодной кнопки.",
+        "ты мог принять\nрешение и\nнаконец получить\nхорошую концовку.",
+        "{call=../..:head_anim:Eyesclosed_P3}но теперь\nуже слишком поздно.\n",
+        "сейчас ты\nстолкнёшься со\nсвоими. . .",
+        "{call=../..:legs_anim:Sanesss}{call=/root/engine:enigma_stop}{call=/root/engine:sanesss_setup}плохой том. плохой том.\nплохой том. плохой том.\nплохой том. плохой том.\nплохой том. плохой том.\nплохой том. плохой том.\nплохой том. плохой том.\nплохой том. плохой том.\nплохой том. плохой том."
     ]
 }
