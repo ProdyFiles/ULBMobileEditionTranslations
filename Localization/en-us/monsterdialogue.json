@@ -194,7 +194,7 @@
     ],
     "sanesss_monster_string_phase3_0": [
         "{call=../..:head_anim:???_P3}...",
-        "{call=../..:head_anim:Wha_P3}what just happened?",
+        "{call=../..:head_anim:Wha_P3}what just\nhappened?",
         "{call=../..:head_anim:huh_P3}..?",
         "{call=../..:head_anim:Ey_P3}oh hey there!",
         "i see that you\nhave finally\narrived huh?",
