@@ -15,7 +15,7 @@
         "* how do you think your\n{offset_x=40}actions have changed this\n{offset_x=40}world?",
         "* still not very outspoken,\n{offset_x=40}eh?",
         "* well, it doesn't matter\n{offset_x=40}anyway.",
-        "* you can drop the act now.\n{offset_x=40}i already know everything.",
+        "* you can drop the act\n{offset_x=40}now.\n{offset_x=40}i already know everything.",
         "* and what i am gonna do now?",
         "* well, you will see very\n{offset_x=40}soon.",
         "* ...{sound=off}",
@@ -23,15 +23,15 @@
     ],
     "lastcorridor_repeat": [
         "* hey.",
-        "* that expression that you're\n{offset_x=40}wearing...",
-        "* it's the same expression i've\n{offset_x=40}seen multiple times\n{offset_x=40}before.",
+        "* that expression that\n{offset_x=40}you're wearing...",
+        "* it's the same expression\n{offset_x=40}i've seen multiple times\n{offset_x=40}before.",
         "* heh...{sound=off}",
         "{call=Underworld:skiplabeldie}{call=Underworld:aggression}* let's just get to the\n{offset_x=40}point."
     ],
     "pacifist_hall": [
         "* i’m glad this is finally\n{offset_x=40}over, after so long...",
         "* we can put this nightmare\n{offset_x=40}to an end.",
-        "* i trust you to make things\n{offset_x=40}right once you go back.",
+        "* i trust you to make\n{offset_x=40}things right once you\n{offset_x=40}go back.",
         "* goodbye kid."
     ],
     "throneroom": [
@@ -59,7 +59,7 @@
         "{call=/root/Underworld:asgorerotatepls}* ...",
         "* Quite frankly...\n{offset_x=40}I never wanted to do this\n{offset_x=40}again.",
         "* But it's obvious by now...",
-        "* You have no chance at redemption.",
+        "* You have no chance at\n{offset_x=40}redemption.",
         "* Everywhere you went,\n{offset_x=40}you sought destruction,\n{offset_x=40}and havoc.",
         "* And each and every\n{offset_x=40}moment...",
         "* It was MY kind who endured\n{offset_x=40}all that suffering.",
