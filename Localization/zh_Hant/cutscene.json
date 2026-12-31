@@ -19,7 +19,7 @@
         "{call=Enemy:head_anim:why}你都不會感到哪怕只有\n一絲的良心不安嗎？",
         "我們的痛苦，只為了滿足你的\n慾望？",
         "{call=Enemy:head_anim:Saddo3 Bleed}天啊。",
-        "到底什麼時候才會有\n好結局？",
+        "when will there ever be a\ngood ending?",
         "{call=Enemy:head_anim:EyesClosed Bleed}...",
         "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}？！"
     ],
@@ -45,7 +45,7 @@
         "我已經放棄希望了。",
         "我無法再繼續了...",
         "我又再次沒能阻止你，\n孩子。",
-        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}抱歉了 大家，我依舊只是\n那個懶散的骷髏。"
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}sorry everyone, guess i'm still\nthat lazy skeleton after all."
     ],
     "phase3_part_1": [
         "你有想過嗎？",

@@ -15,7 +15,7 @@
         "* как твои действия\n{offset_x=40}изменили этот мир?",
         "* всё также молчишь,\n{offset_x=40}хех?",
         "* ну, уже и неважно.",
-        "* можешь перестать\n{offset_x=40}притворяться. я уже\n{offset_x=40}всё прекрасно знаю.",
+        "* you can drop the act\n{offset_x=40}now.\n{offset_x=40}i already know everything.",
         "* что же я теперь сделаю?",
         "* ну, ты узнаешь об этом\n{offset_x=40}очень скоро.",
         "* ...{sound=off}",
@@ -23,15 +23,15 @@
     ],
     "lastcorridor_repeat": [
         "* эй.",
-        "* это выражение твоего\n{offset_x=40}лица...",
-        "* это то же самое\n{offset_x=40}выражение, которое я видел\n{offset_x=40}много раз раньше.",
+        "* that expression that\n{offset_x=40}you're wearing...",
+        "* it's the same expression\n{offset_x=40}i've seen multiple times\n{offset_x=40}before.",
         "* хех...{sound=off}",
         "{call=Underworld:skiplabeldie}{call=Underworld:aggression}* давай просто перейдём к\n{offset_x=40}делу."
     ],
     "pacifist_hall": [
         "* я рад, что это наконец-то\n{offset_x=40}закончилось, спустя\n{offset_x=40}столько времени...",
         "* мы можем положить конец\n{offset_x=40}этому кошмару.",
-        "* я верю, что ты всё\n{offset_x=40}исправишь, когда\n{offset_x=40}вернёшься.",
+        "* i trust you to make\n{offset_x=40}things right once you\n{offset_x=40}go back.",
         "* прощай, малой."
     ],
     "throneroom": [
@@ -59,7 +59,7 @@
         "{call=/root/Underworld:asgorerotatepls}* ...",
         "* Честно говоря...\n{offset_x=40}Я не хотел делать\n{offset_x=40}это вновь.",
         "* Но теперь всё очевидно...",
-        "* Для тебя нет прощения.",
+        "* You have no chance at\n{offset_x=40}redemption.",
         "* Всюду, куда ступала твоя\n{offset_x=40}нога, оставались лишь\n{offset_x=40}гибель и разруха.",
         "* И миг за мигом...",
         "* Именно МОЙ народ нёс бремя\n{offset_x=40}всех этих мук.",

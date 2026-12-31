@@ -19,7 +19,7 @@
         "{call=Enemy:head_anim:why}doesn't that get under\nyour skin in any way?",
         "our suffering for your\npleasure?",
         "{call=Enemy:head_anim:Saddo3 Bleed}god.",
-        "when will there ever be a good\nending?",
+        "when will there ever be a\ngood ending?",
         "{call=Enemy:head_anim:EyesClosed Bleed}...",
         "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}?!"
     ],
@@ -45,7 +45,7 @@
         "i have given up hope now.",
         "i can't go any further...",
         "i have failed to stop you again,\nkid.",
-        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}sorry everyone, guess i'm still just\nthat lazy skeleton after all."
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}sorry everyone, guess i'm still\nthat lazy skeleton after all."
     ],
     "phase3_part_1": [
         "Can you imagine it?",

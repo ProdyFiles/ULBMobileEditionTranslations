@@ -2,11 +2,11 @@
     "monster_string_0": [
         "Es un día hermoso,\nahí afuera,\ncomo siempre.",
         "Los pájaros cantan,\nlas flores\nflorecen...",
-        "En días como este,\nlos monstruos como yo...",
+        "on days like these,\nmonsters like\nme...",
         "{call=/root/engine:_flick_first}{call=../..:head_anim:Serious}{wait=0.3}{sound=off}{font=GulimChe}Ya No Puedo\nPermitirme\nSeguir Sin\nPreocuparme.\n{font=Comic Sans MS}"
     ],
     "monster_string_1": [
-        "{call=../..:head_anim:LookLeft}{sound=on}Un bonito recuerdo\nde los viejos tiempos...\nmás o menos.",
+        "{call=../..:head_anim:LookLeft}{sound=on}a nice throwback\nto the old\ntimes...\nsort of.",
         "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}Pero esto apenas\nes el comienzo."
     ],
     "monster_string_2": [
@@ -18,7 +18,7 @@
         "{call=../..:head_anim:EyesClosed}¿Sabes? Hasta ahora,\nnunca había sabido\nqué era lo que\nestabas haciendo."
     ],
     "monster_string_4": [
-        "{call=../..:head_anim:EyesClosed}Normalmente podía\nadivinarlo por tus\nexpresiones cada vez\nque te veía."
+        "{call=../..:head_anim:EyesClosed}i could usually\nguess it by your\nexpressions\neverytime i see\nyou."
     ],
     "monster_string_5": [
         "{call=../..:head_anim:EyesClosed}Pero ahora, todo\nse ha vuelto aún más extraño."
@@ -32,7 +32,7 @@
         "{call=../..:head_anim:Saddo1}Al final, todo\nencaja y tiene\nsentido, sabes?"
     ],
     "monster_string_8": [
-        "{call=../..:head_anim:Saddo1}Y eso significa que\nhas jugado mucho más\nde lo que jamás imaginaste."
+        "{call=../..:head_anim:Saddo1}and that is, you\nhave played much\nmore than you\never thought."
     ],
     "monster_string_9": [
         "{call=../..:head_anim:EyesClosed}Incluso después de\nconseguir lo que\nquerías...",
@@ -58,7 +58,7 @@
         "{call=../..:head_anim:LookLeft}incluso te las\nvoy a enumerar\nPara ti."
     ],
     "monster_string_14": [
-        "{call=../..:head_anim:really?}y demonios, si hasta\nese hombre se puso\nen alerta por tus\nacciones...",
+        "{call=../..:head_anim:really?}and heck, if\neven that man\nwas alerted by\nyour actions...",
         "{call=../..:head_anim:EyesClosed}eso significa que\nesta vez has ido\ndemasiado lejos."
     ],
     "monster_string_15": [
@@ -94,7 +94,7 @@
         "{call=../..:head_anim:Saddo1}habría sido\ngenial, no lo crees?",
         "{call=../..:head_anim:Saddo3}sin embargo...\nesa oportunidad\nse perdió hace\nmucho tiempo.",
         "{call=../..:head_anim:Funny}pero al final, has llegado bastante\nlejos, eh?",
-        "{call=../..:head_anim:EyesClosed}por desgracia para ti,\nesto no va a ser\nnada agradable.",
+        "{call=../..:head_anim:EyesClosed}unfortunately for\nyou, this\nisn't gonna be\npleasant at all.",
         "{call=../..:head_anim:Wink}y no esperes\nque sea mi\n\"ataque especial\".",
         "{call=../..:head_anim:Serious}no volverás a\nengañarme con\nese truco.",
         "{call=../..:head_anim:EyesClosed}{call=../..:torso_anim:Shrug}bueno,\nallá vamos."
@@ -115,7 +115,7 @@
         "{call=../..:head_anim:Sweat Saddo1}¿es por ese\ndeseo de poder\nque tienes?",
         "{call=../..:head_anim:Saddo3}¿o es alguna\nbroma interna\nque no logro\nentender?",
         "{call=../..:head_anim:Saddo3}en cualquier caso, tú tienes\nque detenerte de una vez.",
-        "{call=../..:head_anim:EyesClosed}todos\nLos monstruos,\nincluso aquellos que\nintentaron protegerte...",
+        "{call=../..:head_anim:EyesClosed}all of the\nmonsters, even\nthe ones who\ntried to protect\nyou...",
         "{call=../..:head_anim:Sweat Saddo1}murieron\npor tu culpa,\nsin ninguna razón\nque lo justificara\nLo que les hiciste",
         "{call=../..:head_anim:Sweat Saddo1}. . .",
         "{call=../..:head_anim:EyesClosed}*suspiro*",
@@ -136,12 +136,12 @@
     ],
     "monster_string_phase2_1": [
         "{call=../..:head_anim:EyesClosed_P2}sabes que cuanto\nmás luchas, más\nme rehusó...",
-        "{call=../..:head_anim:EyesClosed_P2}cuanto más esquivas,\nmás fuertes se vuelven\nlos ataques.",
+        "{call=../..:head_anim:EyesClosed_P2}the more you\ndodge,\nthe harder the\nattacks get.",
         "{call=../..:head_anim:Wink_P2}tenlo muy presente."
     ],
     "monster_string_phase2_2": [
         "{call=../..:head_anim:EyesClosed_P2}yo aún sigo\nSin entender...",
-        "{call=../..:head_anim:heh._P2}Cuál es tu problema?"
+        "{call=../..:head_anim:heh._P2}what's your\nproblem?"
     ],
     "monster_string_phase2_3": [
         "{call=../..:head_anim:EyesClosed_P2}sigues luchando\nsin parar\nuna y otra vez...",
@@ -153,7 +153,7 @@
     ],
     "monster_string_phase2_5": [
         "{call=../..:sweat_anim:0}{call=../..:head_anim:EyesClosed_P2}si yo estuviera\nen tu lugar,\nsimplemente me detendría.",
-        "{call=../..:head_anim:Wink_P2}me relajaría\ny me tomaría un descanso...",
+        "{call=../..:head_anim:Wink_P2}relaxed,\nand took a\nbreak...",
         "{call=../..:head_anim:Angry Eyesclosed_P2}¿y quizás hasta\nharía nuevos\namigos?"
     ],
     "monster_string_phase2_6": [
@@ -194,7 +194,7 @@
     ],
     "sanesss_monster_string_phase3_0": [
         "{call=../..:head_anim:???_P3}...",
-        "{call=../..:head_anim:Wha_P3}what just happened?",
+        "{call=../..:head_anim:Wha_P3}what just\nhappened?",
         "{call=../..:head_anim:huh_P3}..?",
         "{call=../..:head_anim:Ey_P3}oh hey there!",
         "i see that you\nhave finally\narrived huh?",

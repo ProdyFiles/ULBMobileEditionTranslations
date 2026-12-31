@@ -15,7 +15,7 @@
         "* كيف تعتقد أن أفعالك\n{offset_x=40}قد غيرت هذا\n{offset_x=40}العالم؟",
         "* ما زلت غير صريحٍ،\n{offset_x=40}هاه؟",
         "* هذا لا يهم\n{offset_x=40}على أي حال.",
-        "* يمكنك التوقف عن التظاهر الآن.\n{offset_x=40}أنا أعرف كل شيء بالفعل.",
+        "* you can drop the act\n{offset_x=40}now.\n{offset_x=40}i already know everything.",
         "* وماذا سأفعل بك الآن؟",
         "* سترى ذلك قريبًا\n{offset_x=40}جداً.",
         "* ...{sound=off}",
@@ -23,15 +23,15 @@
     ],
     "lastcorridor_repeat": [
         "* أهلاً.",
-        "* ذلك التعبير علي\n{offset_x=40}وجهك...",
-        "* نفس التعبير الذي رأيته\n{offset_x=40}مرات عديدة\n{offset_x=40}من قبل.",
+        "* that expression that\n{offset_x=40}you're wearing...",
+        "* it's the same expression\n{offset_x=40}i've seen multiple times\n{offset_x=40}before.",
         "* هه...{sound=off}",
         "{call=Underworld:skiplabeldie}{call=Underworld:aggression}* دعنا ندخل في الموضوع\n{offset_x=40}فحسب."
     ],
     "pacifist_hall": [
         "* أنا سعيد لانتهاء هذا الأمر أخيراً\n{offset_x=40}بعد طول انتظار...",
         "* يمكننا إنهاء هذا\n{offset_x=40}الكابوس.",
-        "* أثق بأنك ستصلح الأمور\n{offset_x=40}بمجرد عودتك.",
+        "* i trust you to make\n{offset_x=40}things right once you\n{offset_x=40}go back.",
         "* وداعاً ايها الصغير."
     ],
     "throneroom": [
@@ -59,7 +59,7 @@
         "{call=/root/Underworld:asgorerotatepls}* ...",
         "* بصراحة تامة...\n{offset_x=40}لم أرغب أبدًا في فعل\n{offset_x=40}هذا مرة أخرى.",
         "* لكن الأمر بات واضحاً الآن...",
-        "* ليس لديك أي فرصة للتكفير عن أفعالك.",
+        "* You have no chance at\n{offset_x=40}redemption.",
         "* أينما ذهبت،\n{offset_x=40}كنت تسعى إلى الدمار،\n{offset_x=40}والفوضى.",
         "* وفي كل\n{offset_x=40}لحظة...",
         "* أبناء شعبي هم من تحملوا\n{offset_x=40}كل تلك المعاناة.",

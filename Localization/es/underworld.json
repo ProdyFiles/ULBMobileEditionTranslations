@@ -15,7 +15,7 @@
         "* ¿Cómo crees que tus\n{offset_x=40}acciones han cambiado\n{offset_x=40}este mundo?",
         "* sigues sin ser muy\n{offset_x=40}hablador, eh?",
         "* bueno, eso no importa\n{offset_x=40}de todos modos.",
-        "* ya puedes dejar de fingir.\n{offset_x=40}ya lo sé todo.",
+        "* you can drop the act\n{offset_x=40}now.\n{offset_x=40}i already know everything.",
         "* Y qué voy a hacer ahora?",
         "* Bueno, lo verás muy\n{offset_x=40}pronto.",
         "* ...{sound=off}",
@@ -23,15 +23,15 @@
     ],
     "lastcorridor_repeat": [
         "* hey.",
-        "* esa expresión que tienes\n{offset_x=40}en el rostro...",
-        "* es la misma expresión que\n{offset_x=40}he visto tantas veces\n{offset_x=40}antes.",
+        "* that expression that\n{offset_x=40}you're wearing...",
+        "* it's the same expression\n{offset_x=40}i've seen multiple times\n{offset_x=40}before.",
         "* jeje...{sound=off}",
         "{call=Underworld:skiplabeldie}{call=Underworld:aggression}* vayamos directo\n{offset_x=40}al asunto."
     ],
     "pacifist_hall": [
         "* me alegra que por fin\n{offset_x=40}todo esto haya terminado, después de tanto tiempo...",
         "* podemos ponerle fin\n{offset_x=40}a esta pesadilla.",
-        "* confío en que arreglarás\n{offset_x=40}las cosas cuando regreses.",
+        "* i trust you to make\n{offset_x=40}things right once you\n{offset_x=40}go back.",
         "* adiós niño."
     ],
     "throneroom": [
@@ -59,7 +59,7 @@
         "{call=/root/Underworld:asgorerotatepls}* . . .",
         "* Para serte sincero...\n{offset_x=40}nunca quise tener que hacer\n{offset_x=40}esto otra vez.",
         "* Pero a estas alturas es obvio...",
-        "* No tienes ninguna posibilidad de redención.",
+        "* You have no chance at\n{offset_x=40}redemption.",
         "* A dondequiera que ibas,\n{offset_x=40}solo buscabas sembrar\n{offset_x=40}destrucción y caos.",
         "* Y en cada uno de esos\n{offset_x=40}momentos...",
         "* Fue MI gente quien tuvo que soportar\n{offset_x=40}todo ese sufrimiento.",
