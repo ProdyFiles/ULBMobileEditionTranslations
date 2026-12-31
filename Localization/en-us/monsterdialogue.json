@@ -2,11 +2,11 @@
     "monster_string_0": [
         "it's a beautiful\nday outside,\nas usual.",
         "birds are singing,\nflowers are\nblooming...",
-        "on days like these,\nmonsters like me...",
+        "on days like these,\nmonsters like\nme...",
         "{call=/root/engine:_flick_first}{call=../..:head_anim:Serious}{wait=0.3}{sound=off}{font=GulimChe}Can't Afford\nNot To Care\nAnymore.\n{font=Comic Sans MS}"
     ],
     "monster_string_1": [
-        "{call=../..:head_anim:LookLeft}{sound=on}a nice throwback\nto the old times...\nsort of.",
+        "{call=../..:head_anim:LookLeft}{sound=on}a nice throwback\nto the old\ntimes...\nsort of.",
         "{call=../..:head_anim:Wink}{call=../..:torso_anim:Shrug}but this is just\nthe beginning."
     ],
     "monster_string_2": [
@@ -18,7 +18,7 @@
         "{call=../..:head_anim:EyesClosed}y'know, until now,\ni never actually\nknew what you\nwere doing."
     ],
     "monster_string_4": [
-        "{call=../..:head_anim:EyesClosed}i could usually guess it\nby your expressions\neverytime i see\nyou."
+        "{call=../..:head_anim:EyesClosed}i could usually\nguess it by your\nexpressions\neverytime i see\nyou."
     ],
     "monster_string_5": [
         "{call=../..:head_anim:EyesClosed}but now, things\njust got weirder."
