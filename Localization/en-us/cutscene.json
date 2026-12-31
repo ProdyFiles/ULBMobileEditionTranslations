@@ -45,7 +45,7 @@
         "i have given up hope now.",
         "i can't go any further...",
         "i have failed to stop you again,\nkid.",
-        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}sorry everyone, guess i'm still just\nthat lazy skeleton after all."
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}sorry everyone, guess i'm still\nthat lazy skeleton after all."
     ],
     "phase3_part_1": [
         "Can you imagine it?",
