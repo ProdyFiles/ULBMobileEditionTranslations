@@ -23,8 +23,8 @@
     ],
     "lastcorridor_repeat": [
         "* hey.",
-        "* that expression that you're\n{offset_x=40}wearing...",
-        "* it's the same expression i've\n{offset_x=40}seen multiple times\n{offset_x=40}before.",
+        "* that expression that\n{offset_x=40}you're wearing...",
+        "* it's the same expression\n{offset_x=40}i've seen multiple times\n{offset_x=40}before.",
         "* heh...{sound=off}",
         "{call=Underworld:skiplabeldie}{call=Underworld:aggression}* let's just get to the\n{offset_x=40}point."
     ],
