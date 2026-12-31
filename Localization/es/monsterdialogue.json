@@ -136,12 +136,12 @@
     ],
     "monster_string_phase2_1": [
         "{call=../..:head_anim:EyesClosed_P2}sabes que cuanto\nmás luchas, más\nme rehusó...",
-        "{call=../..:head_anim:EyesClosed_P2}cuanto más esquivas,\nmás fuertes se vuelven\nlos ataques.",
+        "{call=../..:head_anim:EyesClosed_P2}the more you\ndodge,\nthe harder the\nattacks get.",
         "{call=../..:head_anim:Wink_P2}tenlo muy presente."
     ],
     "monster_string_phase2_2": [
         "{call=../..:head_anim:EyesClosed_P2}yo aún sigo\nSin entender...",
-        "{call=../..:head_anim:heh._P2}Cuál es tu problema?"
+        "{call=../..:head_anim:heh._P2}what's your\nproblem?"
     ],
     "monster_string_phase2_3": [
         "{call=../..:head_anim:EyesClosed_P2}sigues luchando\nsin parar\nuna y otra vez...",
@@ -153,7 +153,7 @@
     ],
     "monster_string_phase2_5": [
         "{call=../..:sweat_anim:0}{call=../..:head_anim:EyesClosed_P2}si yo estuviera\nen tu lugar,\nsimplemente me detendría.",
-        "{call=../..:head_anim:Wink_P2}me relajaría\ny me tomaría un descanso...",
+        "{call=../..:head_anim:Wink_P2}relaxed,\nand took a\nbreak...",
         "{call=../..:head_anim:Angry Eyesclosed_P2}¿y quizás hasta\nharía nuevos\namigos?"
     ],
     "monster_string_phase2_6": [
@@ -194,7 +194,7 @@
     ],
     "sanesss_monster_string_phase3_0": [
         "{call=../..:head_anim:???_P3}...",
-        "{call=../..:head_anim:Wha_P3}what just happened?",
+        "{call=../..:head_anim:Wha_P3}what just\nhappened?",
         "{call=../..:head_anim:huh_P3}..?",
         "{call=../..:head_anim:Ey_P3}oh hey there!",
         "i see that you\nhave finally\narrived huh?",
