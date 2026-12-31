@@ -94,7 +94,7 @@
         "{call=../..:head_anim:Saddo1}that would've been\ngreat, huh?",
         "{call=../..:head_anim:Saddo3}however...\nthat opportunity\nwas already long\ngone.",
         "{call=../..:head_anim:Funny}anyways, you've\nreached quite the\nmilestone here\nhuh?",
-        "{call=../..:head_anim:EyesClosed}unfortunately for you, this\nisn't gonna be\npleasant at all.",
+        "{call=../..:head_anim:EyesClosed}unfortunately for\nyou, this\nisn't gonna be\npleasant at all.",
         "{call=../..:head_anim:Wink}and don't expect\nit to be my\n\"special attack\".",
         "{call=../..:head_anim:Serious}you won't pull\nthat trick on\nme again.",
         "{call=../..:head_anim:EyesClosed}{call=../..:torso_anim:Shrug}welp, here\ngoes nothing."
