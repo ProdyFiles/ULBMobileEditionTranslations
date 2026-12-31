@@ -136,12 +136,12 @@
     ],
     "monster_string_phase2_1": [
         "{call=../..:head_anim:EyesClosed_P2}знаешь, чем больше\nты сражаешься, тем\nбольше я\nсопротивляюсь...",
-        "{call=../..:head_anim:EyesClosed_P2}чем больше ты\nуклоняешься, тем\nсложнее становятся\nатаки.",
+        "{call=../..:head_anim:EyesClosed_P2}the more you\ndodge,\nthe harder the\nattacks get.",
         "{call=../..:head_anim:Wink_P2}держи это в своей\nголове."
     ],
     "monster_string_phase2_2": [
         "{call=../..:head_anim:EyesClosed_P2}я до сих пор\nне понимаю...",
-        "{call=../..:head_anim:heh._P2}какого чёрта тебе\nнужно?"
+        "{call=../..:head_anim:heh._P2}what's your\nproblem?"
     ],
     "monster_string_phase2_3": [
         "{call=../..:head_anim:EyesClosed_P2}ты бьёшься\nснова и снова...",
@@ -153,7 +153,7 @@
     ],
     "monster_string_phase2_5": [
         "{call=../..:sweat_anim:0}{call=../..:head_anim:EyesClosed_P2}на твоём месте\nя бы просто\nостановился.",
-        "{call=../..:head_anim:Wink_P2}расслабился бы,\nпередохнул...",
+        "{call=../..:head_anim:Wink_P2}relaxed,\nand took a\nbreak...",
         "{call=../..:head_anim:Angry Eyesclosed_P2}и, может, даже\nзавёл бы себе\nновых друзей?"
     ],
     "monster_string_phase2_6": [
@@ -194,7 +194,7 @@
     ],
     "sanesss_monster_string_phase3_0": [
         "{call=../..:head_anim:???_P3}...",
-        "{call=../..:head_anim:Wha_P3}что только что\nпроизошло?",
+        "{call=../..:head_anim:Wha_P3}what just\nhappened?",
         "{call=../..:head_anim:huh_P3}..?",
         "{call=../..:head_anim:Ey_P3}о, а вот и ты!",
         "смотрю, ты\nвсё-таки\nпришёл, да?",
