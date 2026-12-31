@@ -136,7 +136,7 @@
     ],
     "monster_string_phase2_1": [
         "{call=../..:head_anim:EyesClosed_P2}أتعلم؟ كلما\nقاومت أكثر،\nازددت إصرارًا على الرفض...",
-        "{call=../..:head_anim:EyesClosed_P2}كلما زادت مراوغتك، زادت صعوبة الهجمات.",
+        "{call=../..:head_anim:EyesClosed_P2}كلما زادت مراوغتك، زادت الهجمات قوة.",
         "{call=../..:head_anim:Wink_P2}ضع ذلك في اعتبارك."
     ],
     "monster_string_phase2_2": [
@@ -201,12 +201,12 @@
         "{call=../..:head_anim:Eyesclosed_P3}{call=/root/engine:enigma_intro}حسناً يا صغير.",
         "{call=../..:head_anim:heh_P3}ستواجه الآن شيئاً يصعب عليك نسيانه.",
         "{call=../..:head_anim:Eyesclosed_P3}لقد أخبرتك منذ مسارات الإبادة مضت...",
-        "{call=../..:head_anim:hefff_P3}reset.",
-        "{call=../..:head_anim:Normal_P3}but you didn't\nlisten to me.",
-        "{call=../..:head_anim:hefff_P3}you could have\nfixed all this in\nonly a press of\na button.",
-        "you could made\nyour decision, and\nfinally have a\ngood ending.",
-        "{call=../..:head_anim:Eyesclosed_P3}but now, it's\ntoo late.",
-        "now you will\nface out\nyour. . .",
-        "{call=../..:legs_anim:Sanesss}{call=/root/engine:enigma_stop}{call=/root/engine:sanesss_setup}bad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom.\nbad tom. bad tom."
+        "{call=../..:head_anim:hefff_P3}أن تعيد.",
+        "{call=../..:head_anim:Normal_P3}لكنك لم تستمع إلي.",
+        "{call=../..:head_anim:hefff_P3}كان بإمكانك إصلاح كل هذا بضغطة زر واحدة.",
+        "كان بإمكانك اتخاذ\nقرارك، والحصول في النهاية على\nنهاية سعيدة.",
+        "{call=../..:head_anim:Eyesclosed_P3}لكن الآن، فات الأوان.",
+        "الآن ستواجه. . .",
+        "{call=../..:legs_anim:Sanesss}{call=/root/engine:enigma_stop}{call=/root/engine:sanesss_setup}توم سيء. توم سيء.\nتوم سيء. توم سيء.\nتوم سيء. توم سيء.\nتوم سيء. توم سيء.\nتوم سيء. توم سيء.\nتوم سيء. توم سيء.\nتوم سيء. توم سيء."
     ]
 }
