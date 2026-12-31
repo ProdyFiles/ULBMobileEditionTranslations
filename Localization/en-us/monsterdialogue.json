@@ -58,7 +58,7 @@
         "{call=../..:head_anim:LookLeft}i'll even list\nthem down\nfor ya."
     ],
     "monster_string_14": [
-        "{call=../..:head_anim:really?}and heck, if\neven that man\nwas alerted by your\nactions...",
+        "{call=../..:head_anim:really?}and heck, if\neven that man\nwas alerted by\nyour actions...",
         "{call=../..:head_anim:EyesClosed}it means, you've\ngone too far this\ntime."
     ],
     "monster_string_15": [
