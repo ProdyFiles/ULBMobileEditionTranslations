@@ -19,7 +19,7 @@
         "{call=Enemy:head_anim:why}ألا يثير ذلك غضبك\nولو قليلًا؟",
         "معاناتنا من أجل\nمتعتك؟",
         "{call=Enemy:head_anim:Saddo3 Bleed}إله.",
-        "when will there ever be a\ngood ending?",
+        "متى ستكون هناك نهاية سعيدة؟",
         "{call=Enemy:head_anim:EyesClosed Bleed}…",
         "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}؟!"
     ],
@@ -45,7 +45,7 @@
         "لقد فقدت الأمل الآن.",
         "لم أعد أستطيع المضي قدمًا...",
         "لقد فشلت في إيقافك مجددًا،\nأيها الصغير.",
-        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}sorry everyone, guess i'm still\nthat lazy skeleton after all."
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}أنا آسف يا جماعه، أظن أنني ما زلت ذلك الهيكل العظمي الكسول في نهايه."
     ],
     "phase3_part_1": [
         "هل يمكنك تخيّل ذلك؟",
