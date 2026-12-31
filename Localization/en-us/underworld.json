@@ -59,7 +59,7 @@
         "{call=/root/Underworld:asgorerotatepls}* ...",
         "* Quite frankly...\n{offset_x=40}I never wanted to do this\n{offset_x=40}again.",
         "* But it's obvious by now...",
-        "* You have no chance at redemption.",
+        "* You have no chance at\n{offset_x=40}redemption.",
         "* Everywhere you went,\n{offset_x=40}you sought destruction,\n{offset_x=40}and havoc.",
         "* And each and every\n{offset_x=40}moment...",
         "* It was MY kind who endured\n{offset_x=40}all that suffering.",
