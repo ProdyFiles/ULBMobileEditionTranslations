@@ -2,12 +2,12 @@
 	"news_title": "News",
 	"news_labels": [
 		"Loading news...",
-		"Failed to load news (code %d)",
-		"Invalid news format",
+		"Haberler yüklenemedi (code %d)",
+		"Geçersiz haber formatı",
 		"Network error",
-		"No news yet",
-		"LOADING IMAGE...",
-		"IMAGE LOAD ERROR",
-		"IMAGE FORMAT ERROR"
+		"Henüz haber yok",
+		"RESİM YÜKLENİYOR...",
+		"RESİM YÜKLEME HATASI",
+		"RESİM FORMAT HATASI"
 	]
 }
