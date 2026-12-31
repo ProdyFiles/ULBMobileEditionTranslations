@@ -153,7 +153,7 @@
     ],
     "monster_string_phase2_5": [
         "{call=../..:sweat_anim:0}{call=../..:head_anim:EyesClosed_P2}if i were you,\ni would've just\nstopped.",
-        "{call=../..:head_anim:Wink_P2}relaxed,\nand took a break...",
+        "{call=../..:head_anim:Wink_P2}relaxed,\nand took a\nbreak...",
         "{call=../..:head_anim:Angry Eyesclosed_P2}and maybe even\nmade some\nnew friends?"
     ],
     "monster_string_phase2_6": [
