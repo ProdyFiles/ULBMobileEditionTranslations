@@ -141,7 +141,7 @@
     ],
     "monster_string_phase2_2": [
         "{call=../..:head_anim:EyesClosed_P2}i still don't\nunderstand...",
-        "{call=../..:head_anim:heh._P2}what's your problem?"
+        "{call=../..:head_anim:heh._P2}what's your\nproblem?"
     ],
     "monster_string_phase2_3": [
         "{call=../..:head_anim:EyesClosed_P2}you keep fighting\nover and over\nagain...",
