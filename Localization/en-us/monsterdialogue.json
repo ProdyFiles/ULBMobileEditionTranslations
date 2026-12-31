@@ -136,7 +136,7 @@
     ],
     "monster_string_phase2_1": [
         "{call=../..:head_anim:EyesClosed_P2}you know the more\nyou fight, the\nmore i refuse...",
-        "{call=../..:head_anim:EyesClosed_P2}the more you dodge,\nthe harder the\nattacks get.",
+        "{call=../..:head_anim:EyesClosed_P2}the more you\ndodge,\nthe harder the\nattacks get.",
         "{call=../..:head_anim:Wink_P2}keep that in mind."
     ],
     "monster_string_phase2_2": [
