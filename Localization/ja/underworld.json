@@ -1,17 +1,17 @@
 {
     "secret": [
-        "WOW YOU FOUND A SECRET!!!"
+        "うわっ秘密を見つけたね！！！"
     ],
     "skip": [
-        "[color=#ffff0055]Double-Tap to Skip[/color]",
-        "[color=#ffff0055]Tap to Skip[/color]"
+        "[color=#ffff0055]2回タップしてスキップ[/color]",
+        "[color=#ffff0055]タップしてスキップ[/color]"
     ],
     "lastcorridor_firstenc": [
-        "* heya.",
-        "* you've been busy, huh?",
-        "* heh heh heh... as always.",
-        "* so, i've got a question\n{offset_x=40}for ya.",
-        "* but this time, it's a\n{offset_x=40}different one.",
+        "※ よお。",
+        "※ いそがしかった みたいだな？",
+        "※ へへへへ… もちろん。",
+        "※ おまえに\n{offset_x=40}ききたいことが ある。",
+        "※ でも こんかいは ちがう\n{offset_x=40}しつもんだ。",
         "* how do you think your\n{offset_x=40}actions have changed this\n{offset_x=40}world?",
         "* still not very outspoken,\n{offset_x=40}eh?",
         "* well, it doesn't matter\n{offset_x=40}anyway.",
