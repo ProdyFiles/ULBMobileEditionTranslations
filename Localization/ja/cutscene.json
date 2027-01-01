@@ -1,7 +1,7 @@
 {
     "phase1dot5_part_1": [
-        "...",
-        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}would'ja, look at that.",
+        "…",
+        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}へぇ\nみてみなよ。",
         "{call=Enemy:head_anim:why}i can tell by that look in\nyour eyes that this isn't\ntoo familiar.",
         "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}you still got me."
     ],
