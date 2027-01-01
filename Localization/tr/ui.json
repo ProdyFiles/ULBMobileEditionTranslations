@@ -7,8 +7,11 @@
 	"monster_name": [
 		"Sans"
 	],
+	"name_in_sanesss_fight": [
+		"HELP"
+	],
 	"mercy_commands": [
-		"* Spare"
+		"* Bağışla"
 	],
 	"stats_restore": "HP:\nRestored\nITEMS:\nRestored"
 }

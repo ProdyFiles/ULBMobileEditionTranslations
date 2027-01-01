@@ -1,10 +1,10 @@
 {
     "secret": [
-        "WOW YOU FOUND A SECRET!!!"
+        "VAY GİZLİ BİRŞEY BULDUN!!!"
     ],
     "skip": [
-        "[color=#ffff0055]Double-Tap to Skip[/color]",
-        "[color=#ffff0055]Tap to Skip[/color]"
+        "[color=#ffff0055]İki kez basarak Atla[/color]",
+        "[color=#ffff0055]Basarak Atla[/color]"
     ],
     "lastcorridor_firstenc": [
         "* heya.",
