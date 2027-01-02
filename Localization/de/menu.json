@@ -75,7 +75,8 @@
         "APPLY",
         "DEFAULT",
         "CLOSE",
-        "'C' Button"
+        "'C' Button",
+        "Apply to all buttons"
     ],
     "lang_popup": [
         "Language Change",
