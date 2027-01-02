@@ -75,7 +75,8 @@
         "APLICAR",
         "POR DEFECTO",
         "CERRAR",
-        "Boton 'C'"
+        "Boton 'C'",
+        "Apply to all buttons"
     ],
     "lang_popup": [
         "Cambiar el idioma",
