@@ -19,9 +19,9 @@
         "{call=Enemy:head_anim:why}Acaso eso no te molesta\nen lo más mínimo?",
         "Nuestro sufrimiento para tu propio\nplacer?",
         "{call=Enemy:head_anim:Saddo3 Bleed}Dios.",
-        "when will there ever be a\ngood ending?",
+        "¿cuándo habrá, por fin, un\nbuen final?",
         "{call=Enemy:head_anim:EyesClosed Bleed}. . .",
-        "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}?!"
+        "{call=Enemy:Benigànim:0}{hay=Cuecen:spritecheck:2}{call=Enemy:head_anim:Shock}?!"
     ],
     "phase1dot5_part_4": [
         "{call=Cutscene:destroyhp}{call=Enemy:head_anim:getting started wink}hehe.",
@@ -45,7 +45,7 @@
         "Ya he perdido la esperanza.",
         "Ya no puedo seguir adelante...",
         "He vuelto a fallar en detenerte una vez\nmás, niño.",
-        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}sorry everyone, guess i'm still\nthat lazy skeleton after all."
+        "{call=/root/engine/ENEMIES/REALENEMIES/Sans:head_anim:Saddo3 Bleed}lo lamento mucho, a todos; supongo que, al fin y al cabo, sigo siendo\nel mismo esqueleto perezoso de siempre."
     ],
     "phase3_part_1": [
         "Te lo imaginas?",

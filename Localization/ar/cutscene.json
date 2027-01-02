@@ -1,9 +1,9 @@
 {
     "phase1dot5_part_1": [
         "...",
-        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}انظر إلى هذا يا صاح.",
+        "{call=Cutscene:skiplabeldie}{call=Enemy:head_anim:huh}انظر إلى ذلك.",
         "{call=Enemy:head_anim:why}أستطيع أن أرى من نظرة\nعينيك أن هذا ليس\nمألوفًا لك كثيرًا.",
-        "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}ما زلتَ تملكُني."
+        "{call=Cutscene:spritecheck:0}{call=Enemy:head_anim:EyesClosed Bleed}ما زلتَ تهزمني.."
     ],
     "phase1dot5_part_2": [
         "كيف لك أنت، من بين كل\n«الأشياء»، أن تفهم هذا؟",
@@ -18,7 +18,7 @@
     "phase1dot5_part_3": [
         "{call=Enemy:head_anim:why}ألا يثير ذلك غضبك\nولو قليلًا؟",
         "معاناتنا من أجل\nمتعتك؟",
-        "{call=Enemy:head_anim:Saddo3 Bleed}إله.",
+        "{call=Enemy:head_anim:Saddo3 Bleed}يا إله..",
         "متى ستكون هناك نهاية سعيدة؟",
         "{call=Enemy:head_anim:EyesClosed Bleed}…",
         "{call=Enemy:body_anim:0}{call=Cutscene:spritecheck:2}{call=Enemy:head_anim:Shock}؟!"
@@ -32,7 +32,7 @@
         "سأقتصّ منك.",
         "سأثبت أن قتلك ليس\nأمرًا مستحيلًا.",
         "{call=Cutscene:showmeyourgradi}وسأجعلك تعاني\nكما عانينا.",
-        "إذًا، استعدّ يا صغير...",
+        "لذا. استعدّ ايها صغير...",
         "{call=Enemy:eyesglow}{call=Enemy:head_anim:MAD LAD}لأنك على وشك أن تُسحق\nبقوة أكبر بكثير\nمما حدث من قبل."
     ],
     "phase2dot5_part_1": [

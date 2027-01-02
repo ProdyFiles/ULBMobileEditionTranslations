@@ -1,14 +1,14 @@
 {
 	"ui_elements": [
-		"LV",
-		"HP",
+		"NV",
+		"PS",
 		"KR"
 	],
 	"monster_name": [
 		"Sans"
 	],
 	"name_in_sanesss_fight": [
-		"HELP"
+		"AYUDA"
 	],
 	"mercy_commands": [
 		"* Perdonar"
