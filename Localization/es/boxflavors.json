@@ -1,6 +1,6 @@
 {
     "flavor_text_p1": [
-        "* Error!",
+        "* ¡Error!",
         "* Sans finalmente lo está dando\n{offset_x=32}todo.",
         "* Solo sigue atacando.",
         "* No te distraigas, sigue atacando.",
@@ -24,7 +24,7 @@
         "* Sans te está perdonando."
     ],
     "flavor_text_p2": [
-        "* Error!",
+        "* ¡Error!",
         "* Sans va en serio ahora.",
         "* Sans ya no parece estar jugando.",
         "* no dejes de atacar, continúa.",
@@ -49,7 +49,7 @@
         "* Sans te está perdonando."
     ],
     "flavor_text_p3": [
-        "* Error!",
+        "* ¡Error!",
         "* Que es lo que acaba de pasar?",
         "* Solo acaba con el de una vez.",
         "* solo acaba con el de una vez.",
