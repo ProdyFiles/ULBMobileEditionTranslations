@@ -61,10 +61,10 @@
         "Habilitar Luces:",
         "Efectos en pantalla:",
         "Audio de la Fase 3:",
-        "Damage:",
-        "No Heal Mode:",
-        "No Hit Mode:",
-        "Screen Rotations:"
+        "Daño:",
+        "Sin curas:",
+        "Sin recibir daño:",
+        "Rotación de pantalla:"
     ],
     "controltype": [
         "Palo",
@@ -92,6 +92,6 @@
     "themes": [
         "Ultimo",
         "Beta",
-        "Alpha"
+        "Antiguo"
     ]
 }
